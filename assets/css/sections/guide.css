@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Guide — "Гид и экскурсии в Хургаде": WhatsApp CTA + what to see list
+   ========================================================================== */
+
+.guide {
+  padding-block: var(--space-5xl);
+  background: var(--c-paper);
+}
+
+.guide__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+.guide__main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+}
+
+.guide__main h2 {
+  max-width: none;
+}
+
+.guide__lead {
+  max-width: 560px;
+  font-size: 20px;
+  line-height: 1.45;
+  color: var(--c-ink);
+}
+
+.guide__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+
+.guide__phone {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--c-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.guide__phone:hover {
+  text-decoration: underline;
+}
+
+.guide__list {
+  display: flex;
+  flex: 0 0 520px;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.guide__eyebrow {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--c-text);
+}
+
+.guide__items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 16px;
+  border-top: 1px solid var(--c-line);
+}
+
+.guide__item h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--c-ink);
+}
+
+.guide__item p {
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  color: var(--c-text);
+}
+
+/* ---------- Laptop ≤ 1151px ---------- */
+
+@media (max-width: 1151.98px) {
+  .guide__inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .guide__list {
+    flex: none;
+    width: 100%;
+    max-width: 640px;
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .guide {
+    padding-block: var(--space-4xl);
+  }
+
+  .guide__main {
+    gap: 20px;
+  }
+
+  .guide__lead {
+    font-size: 18px;
+  }
+
+  .guide__item h3 {
+    font-size: 22px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .guide {
+    padding-block: 72px;
+  }
+
+  .guide__inner {
+    gap: 32px;
+  }
+
+  .guide__lead {
+    font-size: 17px;
+  }
+
+  .guide__actions {
+    gap: 10px 14px;
+  }
+}

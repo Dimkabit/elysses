@@ -1,0 +1,203 @@
+/* ==========================================================================
+   Elysees Dream Beach Hotel — Design tokens
+   Source of truth: Figma "index2 — Desktop 1440" (node 1154:101246)
+   and its adaptive frames: Laptop 1024, Tablet 768, Mobile 390.
+   Every colour, type step, radius and shadow used on the page is declared here.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- Palette: grounds ---------- */
+  --c-paper: #faf9f5;          /* page background */
+  --c-surface: #fffefb;        /* cards, inputs, pills on paper */
+  --c-mist: #f4f3ef;           /* alternate band, image placeholder, quiet surfaces */
+  --c-ink: #0e1f2c;            /* darkest ink: figures, offer names, footer ground */
+  --c-text: #2e3f4f;           /* body copy and section headings */
+  --c-muted: #576570;          /* input borders, secondary hints */
+  --c-placeholder: #757575;    /* form placeholders */
+  --c-line: #d7dde1;           /* hairlines and dividers on light grounds */
+
+  /* ---------- Palette: Red Sea accents ---------- */
+  --c-accent: #006c9c;         /* primary CTA */
+  --c-accent-hi: #005a8b;      /* CTA hover, water temperature, badge text */
+  --c-accent-deep: #004e77;    /* CTA pressed */
+  --c-accent-soft: #daf0f7;    /* badges, active language */
+  --c-accent-ink: #fcfcf9;     /* text on accent */
+  --c-focus: #006c9c;          /* focus ring */
+  --c-error: #b3261e;
+  --c-success: #0b6b4f;
+
+  /* ---------- Palette: dark grounds ---------- */
+  --c-footer: #0e1f2c;
+  --c-on-dark: #faf9f5;
+  --c-on-dark-muted: #cdcbc1;
+  --c-on-dark-line: #404f5d;
+
+  /* ---------- Palette: hero (photo + glass over it) ---------- */
+  --c-hero-eyebrow-ink: #8e3c26;
+  --c-hero-eyebrow-line: rgba(175, 81, 43, 0.22);
+  --c-hero-eyebrow-from: #fff0d9;
+  --c-hero-eyebrow-to: #fff8f0;
+  --c-hero-dot: #d2572f;
+
+  /* ---------- Palette: glass booking card ---------- */
+  --c-glass-line: rgba(255, 255, 255, 0.68);
+  --c-glass-field-line: rgba(255, 255, 255, 0.32);
+  --c-glass-field-from: rgba(214, 245, 255, 0.115);
+  --c-glass-field-to: rgba(214, 245, 255, 0.04);
+  --c-accent-bright: #0b7fb4;  /* primary CTA on dark glass (top of gradient) */
+
+  /* ---------- Palette: overlays ---------- */
+  /* Hero photo has no paper veil: text sits on the photo in white, and this
+     deep-sea gradient darkens the side where the glass booking card floats
+     (mirrored for RTL in rtl.css). */
+  --scrim-hero-shade: linear-gradient(90deg,
+      rgba(7, 23, 29, 0) 0%,
+      rgba(7, 23, 29, 0) 50%,
+      rgba(7, 23, 29, 0.26) 74%,
+      rgba(7, 23, 29, 0.7) 100%);
+  --scrim-request-horizontal: linear-gradient(90deg,
+      rgba(250, 249, 245, 0.9) 0%,
+      rgba(250, 249, 245, 0.84) 25%,
+      rgba(250, 249, 245, 0.76) 37%,
+      rgba(250, 249, 245, 0.4) 49%,
+      rgba(250, 249, 245, 0) 63%);
+  --scrim-request-vertical: linear-gradient(180deg,
+      var(--c-paper) 0%,
+      rgba(250, 249, 245, 0) 16%,
+      rgba(250, 249, 245, 0) 84%,
+      var(--c-paper) 100%);
+
+  /* ---------- Typography ---------- */
+  /* Metric-matched local fallbacks ("… Fallback", see fonts.css) sit right after each web font:
+     while the woff2 loads, Arial with size-adjust/ascent-override takes its exact place,
+     so text does not jump on language versions that use the web fonts. */
+  --font-display: "Funnel Display", "Funnel Display Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Funnel Sans", "Funnel Sans Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Funnel Display", "Funnel Display Fallback", ui-sans-serif, system-ui, sans-serif; /* glass card title */
+  --font-ui: "Manrope", "Manrope Fallback", ui-sans-serif, system-ui, sans-serif;    /* glass card controls */
+
+  --fs-h1: 77.12px;
+  --lh-h1: 1.02;
+  --ls-h1: -0.032em;
+
+  --fs-h2: 52px;
+  --lh-h2: 1.02;
+  --ls-h2: -0.032em;
+
+  --fs-h3: 24.8px;
+  --lh-h3: 1.2;
+  --ls-h3: -0.032em;
+
+  --fs-lead: 21.04px;
+  --lh-lead: 1.45;
+  --fs-intro: 17px;
+  --lh-intro: 1.6;
+  --fs-body: 16px;
+  --lh-body: 1.6;
+  --fs-sm: 14px;
+  --lh-sm: 1.6;
+  --fs-xs: 13px;
+  --lh-xs: 1.5;
+  --fs-eyebrow: 11px;
+
+  --fs-figure: 60px;
+  --fs-price: 31.25px;
+  --fs-slot-time: 25px;
+  --fs-temp: 34px;
+
+  /* ---------- Spacing & layout ---------- */
+  --container: 1440px;
+  --gutter: 64px;
+  --nav-h: 72px;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-5xl: 120px;
+  --space-6xl: 144px;
+  --space-7xl: 176px;
+
+  /* ---------- Radii ---------- */
+  --r-card: 22px;
+  --r-panel: 24px;
+  --r-md: 16px;
+  --r-sm: 12px;
+  --r-xs: 10px;
+  --r-pill: 999px;
+
+  /* ---------- Elevation ---------- */
+  --shadow-card: 18px 28px 48px 0 rgba(19, 116, 141, 0.38), 2px 3px 6px 0 rgba(41, 77, 94, 0.12);
+  --shadow-sky: 28px 40px 70px -30px rgba(0, 145, 166, 0.45);
+  --shadow-glass: 0 18px 42px 0 rgba(10, 40, 46, 0.34);
+  --shadow-cta: 0 12px 26px -14px rgba(0, 108, 156, 0.62), 2px 3px 6px 0 rgba(41, 77, 94, 0.1);
+  --highlight-cta: inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+  --shadow-header: 0 12px 28px -24px rgba(14, 31, 44, 0.5);
+  --shadow-header-scrolled: 0 10px 24px -18px rgba(14, 31, 44, 0.35);
+  --highlight-glass: inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur: 320ms;
+  --dur-slow: 640ms;
+
+  /* ---------- Layers ---------- */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-header: 200;
+  --z-menu: 300;
+  --z-toast: 500;
+}
+
+/* ---------- Laptop ≤ 1151px (Figma "Laptop 1024") ---------- */
+@media (max-width: 1151.98px) {
+  :root {
+    --fs-h1: 57.15px;
+    --fs-lead: 19.58px;
+    --fs-h2: 42px;
+    --fs-figure: 48px;
+  }
+}
+
+/* ---------- Tablet ≤ 1024px ---------- */
+@media (max-width: 1024px) {
+  :root {
+    --fs-h2: 42px;
+  }
+}
+
+/* ---------- Tablet ≤ 768px (Figma "Tablet 768") ---------- */
+@media (max-width: 768px) {
+  :root {
+    --gutter: 24px;
+    --fs-h1: 40px;
+    --fs-lead: 18px;
+    --fs-h2: 35.2px;
+    --fs-h3: 20px;
+    --fs-figure: 38.72px;
+    --fs-price: 28px;
+    --fs-slot-time: 22px;
+    --fs-temp: 30px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px (Figma "Mobile 390") ---------- */
+@media (max-width: 560px) {
+  :root {
+    --gutter: 16px;
+    --fs-h2: 32px;
+    --fs-intro: 16px;
+    --fs-lead: 18px;
+    --fs-h3: 20px;
+    --fs-figure: 36px;
+  }
+}

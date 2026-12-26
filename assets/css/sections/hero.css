@@ -1,0 +1,746 @@
+/* ==========================================================================
+   Hero
+   Full-bleed night photo (herobg1.avif), white title gradient and lead, glass
+   eyebrow-adjacent controls: the "Смотреть номера" CTA, the rating badge and
+   the frosted glass booking card with a glass submit.
+   One design on every screen: responsive rules only change the grid
+   (two columns → stacked), spacing and type scale — the glass look stays the
+   same as on desktop at every width. RTL: the card-side scrim is mirrored in
+   rtl.css.
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  padding-top: var(--nav-h);
+  background: var(--c-paper);
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  /* Dark night base colour under the photo: the white title stays readable
+     even before the AVIF finishes loading */
+  background: #0f2029 url("../../img/herobg1.avif") center / cover no-repeat;
+  transform-origin: center center;
+  animation: heroBgZoom 16s ease-in-out infinite alternate;
+}
+@keyframes heroBgZoom {
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
+}
+
+/* Deep-sea gradient toward the glass card (no paper veil over the photo) */
+.hero__bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--scrim-hero-shade);
+}
+
+.hero__inner {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+  align-items: center;
+  gap: 64px;
+  width: 100%;
+  max-width: var(--container);
+  min-height: 828px;
+  margin-inline: auto;
+  padding: 16px var(--gutter) 96px;
+}
+
+/* ---------- Copy ---------- */
+
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px 8px 12px;
+  border: 1px solid var(--c-hero-eyebrow-line);
+  border-radius: var(--r-pill);
+  background: linear-gradient(90deg, var(--c-hero-eyebrow-from), var(--c-hero-eyebrow-to));
+  color: var(--c-hero-eyebrow-ink);
+  font-family: var(--font-ui);
+  font-size: var(--fs-eyebrow);
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff8a5c 0%, var(--c-hero-dot) 55%, #b23c1c 100%);
+  box-shadow: 0 0 0 2px rgba(210, 87, 47, 0.16);
+}
+
+.hero__title {
+  max-width: none;
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: 400;
+  line-height: var(--lh-h1);
+  letter-spacing: var(--ls-h1);
+  color: var(--c-paper);
+}
+
+/* White gradient over the photo */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero__title {
+    background: linear-gradient(180deg,
+        rgba(250, 249, 245, 0.88) 0%,
+        rgba(250, 249, 245, 0.88) 42%,
+        rgba(250, 249, 245, 0.55) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+}
+
+.hero__lead {
+  max-width: 347px;
+  font-size: var(--fs-lead);
+  line-height: var(--lh-lead);
+  color: var(--c-paper);
+}
+
+.hero__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+/* Ghost glass CTA on the photo (same pill, glass fill and shine sweep as the header CTA) */
+.hero__cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--c-accent-ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: var(--shadow-cta), var(--highlight-cta);
+  transition:
+    background-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
+}
+
+.hero__cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: -60%;
+  width: 45%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 10%, rgba(255, 255, 255, 0.28) 50%, rgba(255, 255, 255, 0) 90%);
+  transform: skewX(-20deg);
+  transition: inset-inline-start 0.7s var(--ease);
+  pointer-events: none;
+}
+
+.hero__cta:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+}
+
+.hero__cta:hover::after {
+  inset-inline-start: 115%;
+}
+
+.hero__cta:active {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(0);
+}
+
+/* Rating badge: accent-soft fill, accent text (same family as offer badges) */
+.hero__rating {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: #daf0f7bd;
+  color: var(--c-accent-hi);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* ---------- Panel & booking card (frosted glass) ---------- */
+
+.hero__panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 648px;
+  min-width: 0;
+}
+
+.hero-search {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 536px;
+  max-width: 100%;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 24px;
+  
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 60px -24px rgba(11, 37, 69, 0.35);
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.hero-search__title {
+  max-width: none;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 400;
+  font-optical-sizing: auto;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.hero-search__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.hero-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--c-glass-field-line);
+  border-radius: var(--r-md);
+  background: linear-gradient(163deg, var(--c-glass-field-from) 0%, var(--c-glass-field-to) 100%);
+  transition: border-color var(--dur) var(--ease);
+}
+
+.hero-field:focus-within {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.hero-field--full {
+  grid-column: 1 / -1;
+}
+
+.hero-field__label {
+  font-family: var(--font-ui);
+  font-size: var(--fs-eyebrow);
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: 0.8;
+}
+
+.hero-field__control {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+
+.hero-field input,
+.hero-field select {
+  display: block;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color-scheme: dark;
+  outline: none;
+}
+
+.hero-field input:focus-visible,
+.hero-field select:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.hero-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-inline-end: 24px;
+  cursor: pointer;
+  text-overflow: ellipsis;
+}
+
+.hero-field select option {
+  background: #fff;
+  color: var(--c-ink);
+}
+
+.hero-field input[type="date"] {
+  padding-inline-end: 26px;
+  cursor: pointer;
+}
+
+.hero-field input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+.hero-field input[type="date"]::-webkit-datetime-edit {
+  color: #fff;
+  padding: 0;
+}
+
+.hero-field__icon {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 0;
+  width: 16px;
+  height: 16px;
+  color: #fff;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.hero-date__btn {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.hero-date__btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.hero-date__btn:hover {
+  color: #d6f5ff;
+}
+
+/* ---------- Guests dropdown: frosted-glass listbox built over the native select ---------- */
+
+.hero-select {
+  position: relative;
+}
+
+.hero-select:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.hero-select.is-open {
+  border-color: rgba(255, 255, 255, 0.75);
+}
+
+/* Native select stays in the form but is visually replaced by the trigger */
+.hero-field .hero-select__native {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  clip-path: inset(50%);
+}
+
+.hero-select__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: start;
+  cursor: pointer;
+}
+
+.hero-select__trigger:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.hero-select__value {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hero-select__chev {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  color: #fff;
+  pointer-events: none;
+  transition: transform var(--dur) var(--ease);
+}
+
+.hero-select.is-open .hero-select__chev {
+  transform: rotate(180deg);
+}
+
+.hero-select__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline: 0;
+  z-index: var(--z-dropdown);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: var(--r-md);
+  background:
+  /* Верхний слой: тёплый блик стал чуть плотнее (0.3 -> 0.45) */
+  linear-gradient(150deg, rgba(252, 231, 198, 0.45) 0%, rgba(220, 248, 240, 0) 55%),
+  
+  /* Основной слой: белый фон стал почти непрозрачным (0.71 -> 0.92) */
+  linear-gradient(150deg, rgba(255, 255, 255, 0.92) 0%, rgba(218, 218, 218, 0.98) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: 0 24px 48px -20px rgba(5, 20, 26, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px) scale(0.98);
+  transform-origin: top center;
+  transition:
+    opacity var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    visibility 0s linear var(--dur);
+}
+
+.hero-select.is-open .hero-select__menu {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    visibility 0s;
+}
+
+/* Opens upward when there is no room below (set by main.js) */
+.hero-select--up .hero-select__menu {
+  top: auto;
+  bottom: calc(100% + 8px);
+  transform-origin: bottom center;
+  transform: translateY(6px) scale(0.98);
+}
+
+.hero-select--up.is-open .hero-select__menu {
+  transform: none;
+}
+
+.hero-select__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 42px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: var(--c-ink);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: start;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.hero-select__option:hover,
+.hero-select__option:focus {
+  background: rgba(143, 154, 153, 0.738);
+  
+}
+
+.hero-select__option:focus-visible {
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+}
+
+.hero-select__option[aria-selected="true"] {
+  background: rgba(143, 154, 153, 0.738);
+  
+}
+
+.hero-select__check {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  color: rgb(76, 76, 76);
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity var(--dur-fast) var(--ease),
+    transform var(--dur) var(--ease);
+}
+
+.hero-select__option[aria-selected="true"] .hero-select__check {
+  opacity: 1;
+  transform: none;
+}
+
+/* Search submit: glass pill on the frosted card, with the same shine sweep */
+.hero-search__submit {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 16px;
+  padding: 0 26px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.22);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--c-accent-ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  box-shadow: 0 14px 28px -14px rgba(34, 42, 45, 0.75), var(--highlight-cta);
+  cursor: pointer;
+  transition:
+    transform var(--dur) var(--ease),
+    filter var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.hero-search__submit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: -55%;
+  width: 42%;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0) 8%, rgba(255, 255, 255, 0.45) 50%, rgba(255, 255, 255, 0) 92%);
+  transform: skewX(-20deg);
+  transition: inset-inline-start 0.7s var(--ease);
+  pointer-events: none;
+}
+
+.hero-search__submit:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.hero-search__submit:hover::before {
+  inset-inline-start: 115%;
+}
+
+.hero-search__submit:active {
+  filter: brightness(0.94);
+  transform: translateY(0);
+}
+
+.hero-search__submit:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* ==========================================================================
+   Responsive: same glass look over the photo, only grid and spacing adapt
+   ========================================================================== */
+
+/* ---------- Laptop ≤ 1151px: two columns over the photo ---------- */
+
+@media (max-width: 1151.98px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 0.7145fr) minmax(0, 1fr);
+    gap: 48px;
+    min-height: 660px;
+    padding: 16px var(--gutter) 80px;
+  }
+
+  .hero__copy {
+    max-width: 394px;
+  }
+
+  .hero__panel {
+    height: 553px;
+  }
+
+  .hero-search {
+    width: min(460px, 100%);
+  }
+}
+
+/* ---------- Tablet ≤ 768px: copy above the glass card, photo stays behind ---------- */
+
+@media (max-width: 768px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    min-height: 0;
+    padding: 40px var(--gutter) 56px;
+  }
+
+  .hero__copy {
+    max-width: 560px;
+  }
+
+  .hero__panel {
+    height: auto;
+  }
+
+  .hero-search {
+    width: min(536px, 100%);
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .hero__inner {
+    gap: 28px;
+    padding: 32px var(--gutter) 40px;
+  }
+
+  .hero__copy {
+    gap: 20px;
+  }
+
+  .hero__lead {
+    max-width: 310px;
+  }
+
+  .hero__foot {
+    gap: 8px 10px;
+  }
+
+  .hero__cta {
+    padding: 0 20px;
+  }
+
+  .hero-search {
+    padding: 22px 20px 24px;
+  }
+
+  .hero-search__title {
+    font-size: 23px;
+  }
+
+  .hero-search__fields {
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .hero-field {
+    gap: 5px;
+    padding: 12px;
+    border-radius: 14px;
+  }
+
+  .hero-field__label {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-field input,
+  .hero-field select,
+  .hero-select__trigger {
+    font-size: 14px;
+  }
+
+  .hero-select__option {
+    min-height: 44px;
+  }
+}
+
+/* ---------- Small phones ≤ 360px ---------- */
+
+@media (max-width: 360px) {
+  .hero-field {
+    padding: 10px;
+  }
+
+  .hero-field input,
+  .hero-field select,
+  .hero-select__trigger {
+    font-size: 13px;
+  }
+
+  .hero-field input[type="date"] {
+    padding-inline-end: 22px;
+  }
+
+  .hero-date__btn {
+    width: 20px;
+  }
+}

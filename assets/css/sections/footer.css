@@ -1,0 +1,198 @@
+/* ==========================================================================
+   Footer — dark ink ground with brand, navigation, booking and contacts
+   ========================================================================== */
+
+.footer {
+  padding: 96px 0 40px;
+  background: var(--c-footer);
+  color: var(--c-on-dark-muted);
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: minmax(0, 388fr) minmax(0, 259fr) minmax(0, 259fr) minmax(0, 310fr);
+  gap: 32px;
+}
+
+/* ---------- Brand ---------- */
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+
+.footer .brand__name {
+  font-size: 25px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--c-on-dark);
+}
+
+.footer .brand:hover .brand__name {
+  color: #fff;
+}
+
+.footer .brand__meta {
+  font-size: var(--fs-xs);
+  color: var(--c-on-dark-muted);
+}
+
+.footer__slogan {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.032em;
+  color: var(--c-on-dark);
+}
+
+.socials {
+  display: flex;
+  gap: 8px;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-pill);
+  color: var(--c-on-dark);
+  text-decoration: none;
+  transition:
+    background-color var(--dur) var(--ease),
+    color var(--dur) var(--ease);
+}
+
+.socials a:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* ---------- Columns ---------- */
+
+.footer__col {
+  min-width: 0;
+}
+
+.footer__col h3 {
+  margin-bottom: 16px;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--c-on-dark);
+}
+
+.footer__col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__col li {
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--c-on-dark-muted);
+}
+
+.footer__col a {
+  color: var(--c-on-dark-muted);
+  text-decoration: none;
+  transition: color var(--dur) var(--ease);
+}
+
+.footer__col a:hover {
+  color: var(--c-on-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Bottom bar ---------- */
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--c-on-dark-line);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--c-on-dark-muted);
+}
+
+.footer__disclaimer {
+  max-width: 558px;
+}
+
+/* ---------- Laptop ≤ 1024px ---------- */
+
+@media (max-width: 1024px) {
+  .footer__top {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 24px;
+  }
+
+  .footer .brand__name {
+    font-size: 22px;
+  }
+
+  .footer__col li,
+  .footer__col a {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .footer {
+    padding-top: 64px;
+  }
+
+  .footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer .brand__name {
+    font-size: 25px;
+  }
+
+  .footer__bottom {
+    margin-top: 48px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .footer {
+    padding: 64px 0 32px;
+  }
+
+  .footer__top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 40px;
+    padding-top: 24px;
+  }
+}

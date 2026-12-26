@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Request — "Подберём номер и пришлём предложение"
+   Beach photo behind a paper veil; frosted white form card on the right.
+   ========================================================================== */
+
+.request {
+  position: relative;
+  padding-block: var(--space-6xl);
+  background: var(--c-paper);
+  isolation: isolate;
+}
+
+.request__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("../../img/about-beach.jpg") center / cover no-repeat;
+}
+
+.request__bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--scrim-request-vertical), var(--scrim-request-horizontal);
+}
+
+.request__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+  align-items: start;
+  gap: 64px;
+}
+
+/* ---------- Copy ---------- */
+
+.request__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding-top: 12px;
+  min-width: 0;
+}
+
+.request__copy h2 {
+  max-width: none;
+}
+
+.request__lead {
+  max-width: 318px;
+  font-size: var(--fs-intro);
+  line-height: var(--lh-intro);
+  color: var(--c-text);
+}
+
+.perks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 12px 0 0;
+  list-style: none;
+}
+
+.perks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: var(--fs-body);
+  line-height: 1.45;
+  color: var(--c-ink);
+}
+
+.perks .icon {
+  margin-top: 2px;
+  color: var(--c-accent);
+}
+
+/* ---------- Form card ---------- */
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px;
+  padding: 40px;
+  border-radius: var(--r-card);
+  background: rgba(255, 254, 251, 0.86);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-card), var(--highlight-glass);
+}
+
+.form__group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  min-width: 0;
+}
+
+.form__group--full {
+  grid-column: 1 / -1;
+}
+
+.form__submit {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.form__submit .btn__label {
+  display: inline-block;
+}
+
+/* ---------- Laptop ≤ 1151px ---------- */
+
+@media (max-width: 1151.98px) {
+  .request__inner {
+    grid-template-columns: minmax(0, 0.7145fr) minmax(0, 1fr);
+  }
+
+  .form {
+    padding: 32px;
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .request {
+    padding-block: var(--space-4xl);
+  }
+
+  .request__bg::before {
+    background: linear-gradient(180deg, rgba(250, 249, 245, 0.84) 0%, rgba(250, 249, 245, 0.9) 50%, var(--c-paper) 100%);
+  }
+
+  .request__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .request__copy {
+    gap: 20px;
+    padding-top: 0;
+  }
+
+  .request__lead {
+    max-width: 360px;
+  }
+
+  .form {
+    padding: 32px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .request {
+    padding-block: 72px 80px;
+  }
+
+  .request__bg {
+    display: none;
+  }
+
+  .request__copy {
+    gap: 18px;
+  }
+
+  .perks {
+    padding-top: 8px;
+    gap: 10px;
+  }
+
+  .perks li {
+    font-size: 15px;
+  }
+
+  .form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 20px 28px;
+  }
+
+  .form__group--full,
+  .form__submit {
+    grid-column: auto;
+  }
+
+  .form textarea.form__input {
+    min-height: 100px;
+  }
+
+  .form__submit {
+    margin-top: 4px;
+  }
+}

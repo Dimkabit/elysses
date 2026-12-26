@@ -1,0 +1,247 @@
+/* ==========================================================================
+   Weather — "Погода и температура воды": mist band with four climate cards
+   ========================================================================== */
+
+.weather {
+  padding-top: 104px;
+  background: var(--c-paper);
+}
+
+.weather__band {
+  background: var(--c-mist);
+}
+
+.weather__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: 80px var(--gutter) 72px;
+}
+
+.weather__head {
+  display: grid;
+  grid-template-columns: minmax(0, 710fr) minmax(0, 554fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.weather__head h2 {
+  max-width: none;
+}
+
+.weather__lead {
+  font-size: var(--fs-intro);
+  line-height: var(--lh-intro);
+  color: var(--c-text);
+}
+
+.weather__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.climate-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-md);
+  background: var(--c-paper);
+  transition:
+    transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    border-color var(--dur) var(--ease);
+}
+
+.climate-card:hover {
+  border-color: #c3cdd3;
+  box-shadow: 0 16px 30px -22px rgba(14, 31, 44, 0.35);
+  transform: translateY(-2px);
+}
+
+.climate-card__month {
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.032em;
+  color: var(--c-ink);
+}
+
+.climate-card__rule {
+  display: block;
+  height: 1px;
+  background: var(--c-line);
+}
+
+.climate-card__temps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.climate-card__cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.climate-card__label {
+  font-size: var(--fs-sm);
+  line-height: 1.57;
+  color: var(--c-text);
+}
+
+.climate-card__value {
+  font-family: var(--font-display);
+  font-size: var(--fs-temp);
+  font-weight: 400;
+  line-height: 1.09;
+  letter-spacing: -0.032em;
+  color: var(--c-ink);
+  white-space: nowrap;
+}
+
+.climate-card__value--water {
+  color: var(--c-accent-hi);
+}
+
+.weather__source {
+  font-size: var(--fs-sm);
+  line-height: 1.57;
+  color: var(--c-text);
+}
+
+/* ---------- Laptop ≤ 1024px ---------- */
+
+@media (max-width: 1024px) {
+  .weather {
+    padding-top: 88px;
+  }
+
+  .weather__inner {
+    gap: 28px;
+    padding-block: 64px 56px;
+  }
+
+  .weather__head {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .weather__cards {
+    gap: 16px;
+  }
+
+  .climate-card {
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .climate-card__month {
+    font-size: 22px;
+  }
+
+  .climate-card__value {
+    font-size: 28px;
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .weather {
+    padding-top: 64px;
+  }
+
+  .weather__inner {
+    padding-block: 56px;
+  }
+
+  .weather__head {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+  }
+
+  .weather__lead {
+    max-width: 560px;
+  }
+
+  .weather__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .climate-card {
+    padding: 24px;
+  }
+
+  .climate-card__month {
+    font-size: 24px;
+  }
+
+  .climate-card__value {
+    font-size: 32px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .weather {
+    padding-top: 48px;
+  }
+
+  .weather__inner {
+    gap: 24px;
+    padding-block: 48px;
+  }
+
+  .weather__cards {
+    gap: 12px;
+  }
+
+  .climate-card {
+    gap: 14px;
+    padding: 16px 14px;
+    border-radius: 14px;
+  }
+
+  .climate-card__month {
+    font-size: 20px;
+  }
+
+  .climate-card__temps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .climate-card__label {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .climate-card__value {
+    font-size: 27px;
+  }
+
+  .weather__source {
+    font-size: var(--fs-xs);
+  }
+}
+
+@media (max-width: 360px) {
+  .climate-card__value {
+    font-size: 24px;
+  }
+}

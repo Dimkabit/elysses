@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Critical first-screen styles: header + hero.
+   Inlined into <head> by scripts/inject-critical.mjs (static pages) and printed
+   from inc/enqueue.php (WordPress) so the first paint is already styled —
+   including the hero photo background and the backdrop-filter glass — before
+   the full bundled stylesheet arrives. Keep in sync with the main sources.
+   {{IMG}} is replaced with the theme image path at inject time.
+   ========================================================================== */
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-width:320px;overflow-x:clip;background:#faf9f5;color:#2e3f4f;font-family:"Funnel Sans","Funnel Sans Fallback",ui-sans-serif,system-ui,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2{margin:0}
+[hidden]{display:none!important}
+.skip-link{position:fixed;top:12px;inset-inline-start:12px;z-index:500;padding:10px 18px;border-radius:999px;background:#0e1f2c;color:#faf9f5;font-size:14px;text-decoration:none;transform:translateY(-200%)}
+.container{width:100%;max-width:1440px;margin-inline:auto;padding-inline:64px}
+
+/* Header */
+.header{position:fixed;inset:0 0 auto 0;z-index:200;height:72px;background:rgba(250,249,245,.68);border-bottom:1px solid #d7dde1;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:100%}
+.brand{display:inline-flex;flex-direction:column;gap:2px;flex:0 0 auto;color:#0e1f2c;text-decoration:none}
+.brand__name{font-family:"Funnel Display","Funnel Display Fallback",ui-sans-serif,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:1.1;letter-spacing:-.02em;color:#0e1f2c;white-space:nowrap}
+.brand__meta{font-size:13px;line-height:1.1;color:#2e3f4f;white-space:nowrap}
+.nav{display:flex;align-items:center;gap:24px;margin-inline:auto}
+.nav__link{padding-block:8px;font-size:14px;line-height:1.6;color:#2e3f4f;text-decoration:none;white-space:nowrap}
+.header__actions{display:flex;align-items:center;gap:16px;flex:0 0 auto}
+.header__phone{font-size:14px;font-weight:500;line-height:1.6;color:#0e1f2c;text-decoration:none;white-space:nowrap}
+.lang{display:inline-flex;align-items:center;gap:2px;height:40px;padding:4px;border:1px solid #d7dde1;border-radius:10px;background:#fffefb6f}
+.lang__item{display:grid;place-items:center;min-width:40px;height:32px;padding-inline:9px;border-radius:7px;font-size:13px;font-weight:500;line-height:1;color:#2e3f4f;text-decoration:none}
+.lang__item[aria-current="true"]{background:#0e1f2c88;color:#fff}
+.header__cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#0e1f2c88;color:#fff;font-family:"Funnel Sans","Funnel Sans Fallback",ui-sans-serif,system-ui,sans-serif;font-size:16px;font-weight:500;line-height:1;white-space:nowrap;text-decoration:none}
+.burger{display:none;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(215,221,225,.9);border-radius:999px;background:#fffefb;color:#0e1f2c}
+
+/* Hero: photo, gradient to the glass card, frosted glass booking card */
+.hero{position:relative;display:flex;flex-direction:column;min-height:100svh;padding-top:72px;background:#faf9f5;isolation:isolate}
+.hero__bg{position:absolute;inset:0;z-index:-1;background:#0f2029 url("{{IMG}}herobg1.avif") center/cover no-repeat}
+.hero__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,23,29,0) 0%,rgba(7,23,29,0) 50%,rgba(7,23,29,.26) 74%,rgba(7,23,29,.7) 100%)}
+[dir="rtl"] .hero__bg::after{background:linear-gradient(270deg,rgba(7,23,29,0) 0%,rgba(7,23,29,0) 50%,rgba(7,23,29,.26) 74%,rgba(7,23,29,.7) 100%)}
+.hero__inner{flex:1;display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);align-items:center;gap:64px;width:100%;max-width:1440px;min-height:828px;margin-inline:auto;padding:16px 64px 96px}
+.hero__copy{display:flex;flex-direction:column;align-items:flex-start;gap:24px;min-width:0}
+.hero__eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 12px;border:1px solid rgba(175,81,43,.22);border-radius:999px;background:linear-gradient(90deg,#fff0d9,#fff8f0);color:#8e3c26;font-family:"Manrope","Manrope Fallback",ui-sans-serif,system-ui,sans-serif;font-size:11px;font-weight:700;line-height:14px;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap}
+.hero__eyebrow-dot{width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#ff8a5c 0%,#d2572f 55%,#b23c1c 100%)}
+.hero__title{max-width:none;font-family:"Funnel Display","Funnel Display Fallback",ui-sans-serif,system-ui,sans-serif;font-size:77.12px;font-weight:400;line-height:1.02;letter-spacing:-.032em;color:#faf9f5;overflow-wrap:break-word}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.hero__title{background:linear-gradient(180deg,rgba(250,249,245,.88) 0%,rgba(250,249,245,.88) 42%,rgba(250,249,245,.55) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}}
+.hero__lead{max-width:347px;font-size:21.04px;line-height:1.45;color:#faf9f5}
+.hero__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.hero__cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fcfcf9;font-family:"Funnel Sans","Funnel Sans Fallback",ui-sans-serif,system-ui,sans-serif;font-size:16px;font-weight:500;line-height:1;white-space:nowrap;text-decoration:none}
+.hero__rating{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:#daf0f7bd;color:#005a8b;font-size:13px;font-weight:500;line-height:1.5;white-space:nowrap}
+.hero__panel{position:relative;display:flex;align-items:center;justify-content:center;height:648px;min-width:0}
+.hero-search{display:flex;flex-direction:column;align-items:stretch;width:536px;max-width:100%;padding:28px;border:1px solid rgba(255,255,255,.22);border-radius:24px;background:rgba(255,255,255,.12);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 24px 60px -24px rgba(11,37,69,.35);color:#fff}
+.hero-search__title{max-width:none;font-family:"Funnel Display","Funnel Display Fallback",ui-sans-serif,system-ui,sans-serif;font-size:26px;font-weight:400;line-height:1.6;color:#fff}
+.hero-search__fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.hero-field{display:flex;flex-direction:column;gap:6px;min-width:0;padding:14px 16px;border:1px solid rgba(255,255,255,.32);border-radius:16px;background:linear-gradient(163deg,rgba(214,245,255,.115) 0%,rgba(214,245,255,.04) 100%)}
+.hero-field--full{grid-column:1/-1}
+.hero-field__label{font-family:"Manrope","Manrope Fallback",ui-sans-serif,system-ui,sans-serif;font-size:11px;font-weight:700;line-height:1.6;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.8}
+.hero-field__control{position:relative;display:block;min-width:0}
+.hero-field input,.hero-field select{display:block;width:100%;height:24px;margin:0;padding:0;border:0;background:transparent;color:#fff;font-family:"Manrope","Manrope Fallback",ui-sans-serif,system-ui,sans-serif;font-size:16px;font-weight:600;line-height:1.2;color-scheme:dark;outline:none}
+.hero-field select{appearance:none;-webkit-appearance:none;padding-inline-end:24px}
+.hero-field input[type=date]{padding-inline-end:26px}
+.hero-field input[type=date]::-webkit-calendar-picker-indicator{display:none}
+.hero-field__icon{position:absolute;top:50%;inset-inline-end:0;width:16px;height:16px;color:#fff;transform:translateY(-50%);pointer-events:none}
+.hero-date__btn{position:absolute;top:50%;inset-inline-end:0;display:grid;place-items:center;width:24px;height:28px;padding:0;border:0;background:transparent;color:#fff;transform:translateY(-50%);cursor:pointer}
+.hero-date__btn svg{width:16px;height:16px}
+.hero-search__submit{position:relative;display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-top:16px;padding:0 26px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fcfcf9;font-family:"Funnel Sans","Funnel Sans Fallback",ui-sans-serif,system-ui,sans-serif;font-size:16px;font-weight:500;line-height:1;text-align:center;box-shadow:0 14px 28px -14px rgba(34,42,45,.75);cursor:pointer}
+
+/* First-paint responsive layout (same breakpoints as tokens.css / hero.css) */
+@media (max-width:1379.98px){.lang{display:none}}
+@media (max-width:1151.98px){.hero__inner{grid-template-columns:minmax(0,0.7145fr) minmax(0,1fr);gap:48px;min-height:660px;padding:16px 64px 80px}.hero__copy{max-width:394px}.hero__title{font-size:57.15px}.hero__lead{font-size:19.58px}.hero__panel{height:553px}.hero-search{width:min(460px,100%)}}
+@media (max-width:1024px){.nav{display:none}}
+@media (max-width:768px){.container{padding-inline:24px}.header__phone,.header__cta{display:none}.burger{display:grid}.hero__inner{grid-template-columns:minmax(0,1fr);gap:32px;min-height:0;padding:40px 24px 56px}.hero__copy{max-width:560px}.hero__title{font-size:40px}.hero__lead{font-size:18px}.hero__panel{height:auto}.hero-search{width:min(536px,100%)}}
+@media (max-width:560px){.container{padding-inline:16px}.hero__inner{gap:28px;padding:32px 16px 40px}.hero__copy{gap:20px}.hero__lead{max-width:310px}.hero__foot{gap:8px 10px}.hero__cta{padding:0 20px}.hero-search{padding:22px 20px 24px}.hero-search__title{font-size:23px}.hero-search__fields{gap:10px;margin-top:16px}.hero-field{gap:5px;padding:12px;border-radius:14px}.hero-field__label{font-size:10px;letter-spacing:.1em}.hero-field input,.hero-field select{font-size:14px}}
+@media (max-width:360px){.hero-field{padding:10px}.hero-field input,.hero-field select{font-size:13px}.hero-field input[type=date]{padding-inline-end:22px}.hero-date__btn{width:20px}}

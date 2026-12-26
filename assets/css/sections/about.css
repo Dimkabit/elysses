@@ -1,0 +1,121 @@
+/* ==========================================================================
+   About — story on the left, three hotel photos on the right
+   ========================================================================== */
+
+.about {
+  padding-block: var(--space-7xl);
+  background: var(--c-paper);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(0, 1fr);
+  align-items: center;
+  gap: 64px;
+}
+
+.about__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+}
+
+.about__copy p {
+  max-width: 520px;
+  font-size: var(--fs-intro);
+  line-height: var(--lh-intro);
+  color: var(--c-text);
+}
+
+.about__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+  min-width: 0;
+}
+
+.about__figure {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+}
+
+.about__figure--main {
+  grid-column: 1 / -1;
+  gap: 0;
+}
+
+.about__figure--main .photo {
+  aspect-ratio: 728 / 485;
+}
+
+.about__figure--side .photo {
+  aspect-ratio: 356 / 271;
+}
+
+/* ---------- Laptop ≤ 1151px ---------- */
+
+@media (max-width: 1151.98px) {
+  .about__grid {
+    grid-template-columns: minmax(0, 0.7145fr) minmax(0, 1fr);
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .about {
+    padding-block: var(--space-5xl);
+  }
+
+  .about__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .about__copy p {
+    max-width: 608px;
+  }
+
+  .about__figure--main .photo {
+    aspect-ratio: 720 / 480;
+  }
+
+  .about__figure--side .photo {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .about {
+    padding-block: var(--space-4xl);
+  }
+
+  .about__copy {
+    gap: 20px;
+  }
+
+  .about__copy p {
+    font-size: var(--fs-intro);
+  }
+
+  .about__gallery {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .about__figure--main .photo {
+    aspect-ratio: 3 / 2;
+  }
+
+  .about__figure--side .photo {
+    aspect-ratio: 4 / 3;
+  }
+}

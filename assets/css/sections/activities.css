@@ -1,0 +1,264 @@
+/* ==========================================================================
+   Activities — "День в отеле": schedule switcher + photo + Kids Club well
+   ========================================================================== */
+
+.activities {
+  padding-top: var(--space-6xl);
+  background: var(--c-paper);
+}
+
+.activities__head {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: end;
+  gap: 32px;
+}
+
+.activities__lead {
+  max-width: 430px;
+  font-size: var(--fs-intro);
+  line-height: var(--lh-intro);
+  color: var(--c-text);
+}
+
+.activities__tabs {
+  margin-top: 40px;
+}
+
+.activities__stage {
+  margin-top: 40px;
+}
+
+.activities__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 728fr) minmax(0, 520fr);
+  align-items: start;
+  gap: 64px;
+}
+
+/* ---------- Schedule ---------- */
+
+.slots {
+  border-bottom: 1px solid var(--c-line);
+}
+
+.slot {
+  display: grid;
+  grid-template-columns: 206px minmax(0, 1fr);
+  min-height: 134px;
+  padding: 24px 0;
+  border-top: 1px solid var(--c-line);
+}
+
+.slot__time {
+  font-family: var(--font-display);
+  font-size: var(--fs-slot-time);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.032em;
+  color: var(--c-ink);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.slot__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.slot__title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--c-ink);
+}
+
+.slot__desc {
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--c-text);
+}
+
+.slot__where {
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--c-text);
+  opacity: 0.92;
+}
+
+/* ---------- Photo ---------- */
+
+.activities__photo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  min-width: 0;
+}
+
+.activities__photo .photo {
+  aspect-ratio: 520 / 416;
+}
+
+.activities__photo figcaption {
+  padding-inline: 0;
+}
+
+/* ---------- Kids Club well ---------- */
+
+.kids {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 64px;
+  padding: 40px;
+  border-radius: var(--r-card);
+  background: var(--c-mist);
+}
+
+.kids > div {
+  max-width: 704px;
+}
+
+.kids h3 {
+  margin-bottom: 4px;
+  font-size: var(--fs-h3);
+  line-height: 1.2;
+  letter-spacing: var(--ls-h3);
+  color: var(--c-text);
+}
+
+.kids p {
+  max-width: 607px;
+  font-size: var(--fs-intro);
+  line-height: var(--lh-intro);
+  color: var(--c-text);
+}
+
+.kids__cta {
+  flex: 0 0 auto;
+}
+
+/* ---------- Laptop ≤ 1024px ---------- */
+
+@media (max-width: 1024px) {
+  .activities {
+    padding-top: var(--space-6xl);
+  }
+
+  .activities__panel {
+    grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .slot {
+    grid-template-columns: 150px minmax(0, 1fr);
+    min-height: 120px;
+  }
+
+  .slot__title {
+    font-size: 18px;
+  }
+
+  .kids {
+    padding: 32px;
+  }
+}
+
+/* ---------- Tablet ≤ 768px ---------- */
+
+@media (max-width: 768px) {
+  .activities {
+    padding-top: 96px;
+  }
+
+  .activities__head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .activities__lead {
+    max-width: 520px;
+  }
+
+  .activities__tabs {
+    margin-top: 32px;
+  }
+
+  .activities__stage {
+    margin-top: 32px;
+  }
+
+  .activities__panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .slot {
+    grid-template-columns: 176px minmax(0, 1fr);
+    min-height: 0;
+    padding: 22px 0 24px;
+  }
+
+  .slot__title {
+    font-size: 20px;
+  }
+
+  .activities__photo .photo {
+    aspect-ratio: 16 / 10;
+  }
+
+  .kids {
+    margin-top: 48px;
+    padding: 32px;
+  }
+}
+
+/* ---------- Mobile ≤ 560px ---------- */
+
+@media (max-width: 560px) {
+  .activities {
+    padding-top: 72px;
+  }
+
+  .activities__tabs {
+    margin-top: 28px;
+  }
+
+  .slot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 20px 0 22px;
+  }
+
+  .slot__time {
+    line-height: 1;
+  }
+
+  .slot__title {
+    font-size: 19px;
+  }
+
+  .activities__photo .photo {
+    aspect-ratio: 5 / 4;
+  }
+
+  .kids {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 40px;
+    padding: 24px;
+  }
+
+  .kids h3 {
+    font-size: 19px;
+  }
+
+  .kids__cta {
+    align-self: center;
+  }
+}

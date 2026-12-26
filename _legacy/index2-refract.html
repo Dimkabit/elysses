@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elysees Dream Beach Hotel: курорт 4 звезды на первой линии, Хургада</title>
+<meta name="description" content="Elysees Dream Beach Hotel By AMARINA: курорт 4 звезды на первой линии Красного моря в Хургаде. Всё включено, частный пляж, аквапарк и спа.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400&family=Funnel+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Catalogue (draw 1a6bff) · genre: atmospheric · theme: Refract (deal 1/3, seed hotel-resort-red-sea-497d·1e97cd51·2026-12-21·r0) · redesign: full
+ * hero: Stage · nav: edge-aligned · footer: index columns · imagery: photographs, the hotel's own eight from the page · signature: live Red Sea water light on the search panel and the request band · refract: water/pool · job: book
+ * axes: light/grotesk-sans/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: R, the light is held to two grounds (hero panel, request band) and all eight pictures are the hotel's own */
+/* Hallmark · reworded "Курорт, где море рядом с каждым шагом" to "Курорт на первой линии" · 54 names the eyebrow, the plain label leads */
+/* Hallmark · reworded "Выберите своё пространство" to "Четыре типа номеров" · 54 names the eyebrow, the count leads */
+/* Hallmark · reworded "День, который хочется прожить" to "День в отеле" · 54 names the eyebrow, the plain label leads */
+/* Hallmark · reworded "Заявка отправлена" to "Форма пока не подключена" · 70 forbids a success state with no request */
+/* Hallmark · reworded "Kids Club 10:00–12:00 и 14:00–16:00" to "Kids Club 10:00-12:00 и 14:00-16:00" · 19 bans the en dash in copy */
+/* Hallmark · dropped n · the noise-filter id lived only inside the old CSS data URI */
+/* Hallmark · answered F19 · three weights in use: Funnel Display 400, Funnel Sans 400 and 500 */
+/* Hallmark · dismissed 42 · the footer is the dealt index columns, a wider brand block beside three link columns, named in the stamp */
+/* Hallmark · hero-review: fix · 3 findings · 3 resolved */
+/* Hallmark · finish-review: subagent · 4 findings · 3 resolved 1 answered */
+/* Hallmark · answered F3 · balance on heads is the F3 requirement itself; no head ends on a stub at 375 or 1280 */
+@import url("./tokens.css");
+@import url("./base.css");
+
+:root {
+  --nav-h: 72px;
+  --color-ink-soft: oklch(84% 0.014 95);
+  --color-ink-rule: oklch(42% 0.03 245);
+  --color-glass: color-mix(in oklab, var(--color-light) 76%, transparent);
+  --color-glass-strong: color-mix(in oklab, var(--color-light) 90%, transparent);
+  --shadow-nav: 0 1px 0 var(--color-rule), 0 12px 28px -22px oklch(30% 0.04 240 / 0.45);
+}
+
+html { scroll-behavior: smooth; }
+body { font-size: 1.0625rem; line-height: 1.6; color: var(--color-ink-2); }
+.lead { color: var(--color-ink-2); }
+h1, h2 { line-height: 1.02; }
+h3 { line-height: 1.2; }
+strong { font-weight: 500; }
+
+.skip { position: absolute; left: var(--space-md); top: var(--space-md); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-inner); background: var(--color-paper); color: var(--color-paper); font-weight: 500; text-decoration: none; transform: translateY(calc(-100% - var(--space-xl))); transition: transform var(--dur-short) var(--ease-out); }
+.skip:focus-visible { transform: none; }
+
+/* ---------- controls ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs); min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; line-height: 1; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); box-shadow: var(--shadow-card); }
+.btn--primary:hover { background: var(--color-accent-hi); }
+.btn--quiet { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-muted); }
+.btn--quiet:hover { background: var(--color-light); }
+
+.icon { width: 20px; height: 20px; flex: 0 0 20px; }
+
+/* ---------- header ---------- */
+.header { position: fixed; inset: 0 0 auto 0; z-index: var(--z-sticky-nav); height: var(--nav-h); display: flex; align-items: center; transition: background-color var(--color-paper) var(--color-paper), box-shadow var(--dur-short) var(--ease-out); }
+.header--scrolled { background: var(--color-paper); box-shadow: var(--shadow-nav); }
+.header__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); }
+.brand { display: flex; flex-direction: column; gap: var(--space-3xs); color: var(--color-ink); text-decoration: none; line-height: 1.1; }
+.brand__name { font-family: var(--font-display); font-size: var(--text-lg); letter-spacing: -0.02em; }
+.brand__meta { font-size: var(--text-xs); color: var(--color-ink-2); }
+.nav { display: flex; align-items: center; gap: var(--space-lg); }
+.nav__link { padding-block: var(--space-xs); font-size: var(--text-sm); font-weight: 400; color: var(--color-ink-2); text-decoration: none; white-space: nowrap; }
+.nav__link:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.header__actions { display: flex; align-items: center; gap: var(--space-md); }
+.header__phone { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); text-decoration: none; white-space: nowrap; }
+.header__phone:hover { text-decoration: underline; }
+.burger { display: none; width: 44px; height: 44px; padding: 0; align-items: center; justify-content: center; border: 0; border-radius: var(--radius-pill); background: var(--color-light); color: var(--color-ink); box-shadow: var(--edge-light), var(--shadow-card); cursor: pointer; }
+.burger span { position: relative; display: block; width: 18px; height: 2px; background: currentColor; transition: transform var(--dur-short) var(--ease-out); }
+.burger span::before, .burger span::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; background: currentColor; transition: transform var(--dur-short) var(--ease-out); }
+.burger span::before { top: -6px; }
+.burger span::after { top: 6px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { transform: translateY(6px) rotate(45deg); }
+.burger[aria-expanded="true"] span::after { transform: translateY(-6px) rotate(-45deg); }
+.burger:active { transform: translateY(1px); }
+.burger:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.mobile-menu { position: fixed; inset: 0; z-index: var(--z-sticky); display: flex; flex-direction: column; justify-content: center; gap: var(--space-md); padding: calc(var(--nav-h) + var(--space-xl)) var(--space-lg) var(--space-xl); background: var(--color-paper); }
+.mobile-menu a:not(.btn) { font-family: var(--font-display); font-size: clamp(1.75rem, 7vw, 2.5rem); line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); text-decoration: none; }
+.mobile-menu a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+.mobile-menu .mobile-menu__phone { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; margin-top: var(--space-lg); }
+.mobile-menu .btn { align-self: flex-start; margin-top: var(--space-sm); }
+
+.to-top { position: fixed; right: var(--space-lg); bottom: var(--space-lg); z-index: var(--z-sticky); width: 48px; height: 48px; display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-pill); background: var(--color-ink); color: var(--color-paper); box-shadow: var(--shadow-card); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.to-top:hover { background: var(--color-ink-2); }
+.to-top:active { transform: translateY(1px); }
+.to-top:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ---------- hero ---------- */
+.hero {
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; padding-top: var(--nav-h); }
+.hero__inner { flex: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: var(--space-2xl); padding-block: var(--space-md) var(--space-3xl); }
+.hero__copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-lg); min-width: 0; }
+.hero__title { max-width: 12ch; font-size: clamp(2.5rem, 4.8vw + 0.5rem, 5rem); }
+.hero__lead { max-width: 30ch; }
+.hero__foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); }
+.hero__rating { font-size: var(--text-sm); color: var(--color-ink-2); }
+
+.hero__panel { position: relative; display: flex; align-items: center; justify-content: center; height: clamp(520px, 72svh, 680px); padding: var(--space-xl); border-radius: var(--radius-card); overflow: hidden; background: var(--color-shade); box-shadow: var(--shadow-cast); }
+.light { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.clear { position: relative; z-index: 2; background: var(--color-glass); border-radius: var(--radius-card); box-shadow: var(--edge-light), var(--shadow-card); }
+
+.search { width: min(100%, 440px); padding: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-md); }
+.search__title { font-size: var(--text-xl); letter-spacing: var(--tracking-display); }
+.search__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md) var(--space-sm); }
+.field { display: flex; flex-direction: column; gap: var(--space-2xs); min-width: 0; }
+.field--full { grid-column: 1 / -1; }
+.field label, .form__label { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); line-height: 1.3; }
+.field input, .field select, .form__input { width: 100%; min-height: 48px; padding: 0 var(--space-sm); border: 1px solid var(--color-muted); border-radius: var(--radius-inner); background: var(--color-light); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); font-weight: 400; line-height: 1.2; color-scheme: light; }
+.field input, .field select { font-size: var(--text-sm); font-weight: 500; }
+.search__submit { width: 100%; }
+
+.select { position: relative; display: block; min-width: 0; }
+.select select { appearance: none; -webkit-appearance: none; padding-right: calc(var(--space-xl) + var(--space-2xs)); cursor: pointer; transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.select select:hover { border-color: var(--color-ink-2); background-color: var(--color-paper); }
+.select select:disabled { opacity: 0.55; cursor: not-allowed; }
+.select select:has(option[value=""]:checked) { color: var(--color-ink-2); }
+.select__icon { position: absolute; top: 50%; right: var(--space-sm); width: 20px; height: 20px; transform: translateY(-50%); color: var(--color-ink-2); pointer-events: none; transition: transform var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.select:hover .select__icon, .select:focus-within .select__icon { color: var(--color-ink); }
+.select:focus-within .select__icon { transform: translateY(-50%) rotate(180deg); }
+@supports (appearance: base-select) {
+  .select select, .select select::picker(select) { appearance: base-select; }
+  .select select { padding-right: calc(var(--space-xl) + var(--space-2xs)); }
+  .select select::picker-icon { display: none; }
+  .select select::picker(select) { margin-block: var(--space-xs); padding: var(--space-2xs); border: 0; border-radius: var(--radius-inner); background: var(--color-light); color: var(--color-ink); box-shadow: var(--edge-light), var(--shadow-card); }
+  .select select option { padding: var(--space-sm) var(--space-md); border-radius: var(--radius-inner); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 400; line-height: 1.35; color: var(--color-ink); background-color: transparent; }
+  .select select option:hover, .select select option:focus { background-color: var(--color-paper-2); }
+  .select select option:checked { font-weight: 500; background-color: var(--color-accent-soft); }
+  .select select option::checkmark { display: none; }
+}
+
+.date { position: relative; display: block; min-width: 0; }
+.date input { padding-right: calc(var(--space-xl) + var(--space-md)); cursor: pointer; transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.date input:hover { border-color: var(--color-ink-2); background-color: var(--color-paper); }
+.date input::-webkit-calendar-picker-indicator { display: none; }
+.date__btn { position: absolute; top: 50%; right: var(--space-3xs); width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink-2); cursor: pointer; transform: translateY(-50%); transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.date__btn:hover { background: var(--color-paper-2); color: var(--color-ink); }
+.date__btn:active { background: var(--color-paper-3); }
+.date__btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.date__btn svg { width: 20px; height: 20px; }
+
+.calendar { position: fixed; z-index: var(--z-dropdown); width: 352px; max-width: calc(100% - var(--space-md)); padding: var(--space-md); border-radius: var(--radius-card); background: var(--color-light); color: var(--color-ink); box-shadow: var(--edge-light), var(--shadow-card); }
+.calendar__head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xs); margin-bottom: var(--space-sm); }
+.calendar__title { flex: 1; font-family: var(--font-display); font-size: var(--text-lg); font-weight: 400; line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); text-align: center; }
+.calendar__btn { flex: 0 0 44px; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.calendar__btn:hover { background: var(--color-paper-2); }
+.calendar__btn:active { transform: translateY(1px); }
+.calendar__btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.calendar__btn svg { width: 20px; height: 20px; }
+.calendar__week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-3xs); margin-bottom: var(--space-2xs); }
+.calendar__week span { padding-block: var(--space-2xs); font-size: var(--text-xs); line-height: 1.3; color: var(--color-ink-2); text-align: center; }
+.calendar__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-3xs); }
+.calendar__blank { height: 44px; }
+.calendar__daybtn { height: 44px; padding: 0; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 400; font-variant-numeric: tabular-nums; line-height: 1; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.calendar__daybtn:hover:not(:disabled) { background: var(--color-paper-2); }
+.calendar__daybtn:active:not(:disabled) { transform: translateY(1px); }
+.calendar__daybtn:focus-visible { position: relative; z-index: 1; outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.calendar__daybtn:disabled { opacity: 0.4; cursor: not-allowed; }
+.calendar__daybtn.is-today { font-weight: 500; box-shadow: inset 0 0 0 1px var(--color-accent); }
+.calendar__daybtn.is-in-range { border-radius: var(--radius-inner); background: var(--color-accent-soft); color: var(--color-ink); }
+.calendar__daybtn.is-start, .calendar__daybtn.is-end, .calendar__daybtn.is-selected { background: var(--color-accent); color: var(--color-accent-ink); font-weight: 500; box-shadow: none; }
+.calendar__daybtn.is-start:hover, .calendar__daybtn.is-end:hover, .calendar__daybtn.is-selected:hover { background: var(--color-accent-hi); }
+
+.light-toggle { position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: var(--color-glass-strong); color: var(--color-ink); box-shadow: var(--edge-light), var(--shadow-card); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; line-height: 1; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.light-toggle:hover { background: var(--color-light); }
+.light-toggle:active { transform: translateY(1px); }
+.light-toggle:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.light-toggle:disabled { opacity: 0.55; cursor: not-allowed; }
+.light-toggle svg { width: 16px; height: 16px; }
+.light-toggle .icon-play { display: none; }
+.light-toggle[aria-pressed="true"] .icon-pause { display: none; }
+.light-toggle[aria-pressed="true"] .icon-play { display: block; }
+.hero__panel > .light-toggle { right: var(--space-lg); bottom: var(--space-lg); }
+
+/* ---------- about ---------- */
+.about { padding-block: var(--section-gap-l); }
+.about__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: var(--space-2xl); }
+.about__copy { display: flex; flex-direction: column; gap: var(--space-lg); align-items: flex-start; min-width: 0; }
+.about__gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); min-width: 0; }
+.about__main { grid-column: 1 / -1; margin: 0; }
+.photo { margin: 0; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-2); }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.about__main .photo { aspect-ratio: 3 / 2; }
+.about__side { margin: 0; display: flex; flex-direction: column; gap: var(--space-xs); }
+.about__side .photo { aspect-ratio: 21 / 16; }
+.about__side figcaption, .about__main figcaption, .activities__photo figcaption { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.4; }
+
+/* ---------- facts: feature rows + figures ---------- */
+.facts { background: var(--color-paper-2); padding-block: var(--section-gap-s); }
+.facts__title { max-width: 22ch; }
+.features { list-style: none; margin: var(--space-xl) 0 0; padding: 0; border-bottom: 1px solid var(--color-rule); }
+.feature { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: baseline; padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.feature p { max-width: 62ch; }
+.figures { list-style: none; margin: var(--space-2xl) 0 0; padding: var(--space-xl) 0 0; border-top: 1px solid var(--color-rule); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.figure { display: flex; flex-direction: column; gap: var(--space-xs); padding-left: var(--space-lg); border-left: 1px solid var(--color-rule); min-width: 0; }
+.figure:first-child { padding-left: 0; border-left: 0; }
+.figure__value { font-family: var(--font-display); font-size: var(--text-display-s); font-weight: 400; line-height: 1; letter-spacing: var(--tracking-display); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.figure__label { font-size: var(--text-sm); line-height: 1.4; color: var(--color-ink-2); max-width: 24ch; }
+
+/* ---------- segmented tabs ---------- */
+.tabs { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.tab { min-height: 44px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink-2); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer; box-shadow: inset 0 0 0 1px var(--color-rule); transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.tab:hover:not([aria-selected="true"]) { color: var(--color-ink); background: var(--color-paper-2); }
+.tab[aria-selected="true"] { background: var(--color-ink); color: var(--color-paper); box-shadow: none; }
+.tab:active { transform: translateY(1px); }
+.tab:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.tab:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ---------- rooms ---------- */
+.rooms { padding-block: var(--section-gap); }
+.rooms__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-lg); }
+.rooms__intro { display: flex; flex-direction: column; gap: var(--space-sm); max-width: 40rem; }
+.room-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); margin-top: var(--space-2xl); }
+.room { display: flex; flex-direction: column; min-width: 0; }
+.room__media { position: relative; margin: 0; aspect-ratio: 16 / 10; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-2); }
+.room__media img { width: 100%; height: 100%; object-fit: cover; }
+.room__badge { position: absolute; left: var(--space-md); bottom: var(--space-md); z-index: 1; padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-light); color: var(--color-ink); font-size: var(--text-xs); font-weight: 500; line-height: 1.4; }
+.room__body { display: flex; flex-direction: column; gap: var(--space-sm); flex: 1; padding-top: var(--space-lg); }
+.room__title { font-size: var(--text-title); }
+.room__specs { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2xs) 0; margin: 0; padding: 0; font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.4; }
+.room__specs li + li { margin-left: var(--space-sm); padding-left: var(--space-sm); border-left: 1px solid var(--color-rule); }
+.room__desc { font-size: var(--text-md); }
+.room__foot { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: auto; padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+.room__price { display: flex; align-items: baseline; gap: var(--space-2xs); color: var(--color-ink-2); font-size: var(--text-sm); white-space: nowrap; }
+.room__price strong { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 400; line-height: 1; letter-spacing: var(--tracking-display); color: var(--color-ink); }
+
+/* ---------- offers ---------- */
+.offers { padding-block: var(--section-gap-l) var(--section-gap); }
+.offers__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
+.offers__lead { max-width: 46ch; }
+.offers__list { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; border-bottom: 1px solid var(--color-rule); }
+.offers__row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 3.4fr) minmax(0, 1.7fr) minmax(0, 2.1fr); gap: var(--gap-columns); align-items: center; }
+.offers__row--head { padding-bottom: var(--space-sm); border-top: 1px solid var(--color-rule); padding-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-ink-2); }
+.offers__list li:not(.offers__row--head) { border-top: 1px solid var(--color-rule); }
+.offer { padding-block: var(--space-lg); text-decoration: none; color: var(--color-ink-2); border-radius: var(--radius-inner); transition: background-color var(--dur-short) var(--ease-out); }
+.offer:hover { background: var(--color-paper-2); }
+.offer__name { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); font-family: var(--font-display); font-size: var(--text-title); line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.offer__tag { padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-accent-soft); color: var(--color-accent-hi); font-family: var(--font-body); font-size: var(--text-xs); font-weight: 500; letter-spacing: normal; line-height: 1.5; white-space: nowrap; }
+.offer__meta { font-size: var(--text-sm); }
+.offer__price { font-size: var(--text-md); color: var(--color-ink); white-space: nowrap; }
+.offer__price span { font-size: var(--text-sm); color: var(--color-ink-2); }
+.offer__cta { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-rule); text-underline-offset: 0.2em; white-space: nowrap; }
+.offer:hover .offer__cta { text-decoration-color: var(--color-accent); color: var(--color-accent-hi); }
+
+/* ---------- activities ---------- */
+.activities { padding-block: var(--section-gap) 0; }
+.activities__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; }
+.activities__lead { max-width: 46ch; }
+.activities__tabs { margin-top: var(--space-xl); }
+.activities__stage { margin-top: var(--space-xl); }
+.activities__panel { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: start; }
+.slots { display: flex; flex-direction: column; border-bottom: 1px solid var(--color-rule); }
+.slot { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: var(--gap-columns); align-items: baseline; padding-block: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.slot__time { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 400; line-height: 1.1; letter-spacing: var(--tracking-display); color: var(--color-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.slot__body { display: flex; flex-direction: column; gap: var(--space-2xs); min-width: 0; }
+.slot__title { font-size: var(--text-lg); font-weight: 500; color: var(--color-ink); line-height: 1.3; }
+.slot__desc { font-size: var(--text-md); }
+.slot__where { font-size: var(--text-sm); color: var(--color-ink-2); }
+.activities__photo { margin: 0; display: flex; flex-direction: column; gap: var(--space-sm); }
+.activities__photo .photo { aspect-ratio: 5 / 4; }
+.kids { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-lg); margin-top: var(--space-2xl); padding: var(--space-xl); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.kids > div { display: flex; flex-direction: column; gap: var(--space-2xs); max-width: 44rem; }
+
+/* ---------- request (lit ground 2) ---------- */
+.request { position: relative; isolation: isolate; padding-block: var(--section-gap); margin-top: var(--section-gap); background: var(--color-paper); }
+.request::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to bottom, var(--color-paper) 0%, transparent 16%, transparent 84%, var(--color-paper) 100%); }
+.request__light { position: absolute; inset: 0; z-index: 0; -webkit-mask-image: linear-gradient(to right, transparent 0%, transparent 46%, var(--color-ink) 68%); mask-image: linear-gradient(to right, transparent 0%, transparent 46%, var(--color-ink) 68%); }
+.request__inner { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
+.request__copy { display: flex; flex-direction: column; gap: var(--space-lg); align-items: flex-start; padding-top: var(--space-sm); }
+.request__lead { max-width: 34ch; }
+.perks { list-style: none; margin: var(--space-sm) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-sm); }
+.perks li { display: flex; align-items: flex-start; gap: var(--space-sm); font-size: var(--text-md); color: var(--color-ink); line-height: 1.45; }
+.perks .icon { color: var(--color-accent); margin-top: var(--space-3xs); }
+
+.form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); padding: var(--space-xl); }
+.form__group { display: flex; flex-direction: column; gap: var(--space-2xs); min-width: 0; }
+.form__group--full { grid-column: 1 / -1; }
+.form__input:focus-visible, .field input:focus-visible, .field select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.form__input[aria-invalid="true"] { border-color: var(--color-error); }
+.form__error { min-height: 1lh; font-size: var(--text-xs); line-height: 1.3; color: var(--color-error); }
+textarea.form__input { min-height: 104px; padding: var(--space-sm) var(--space-sm); resize: vertical; line-height: 1.45; }
+.stepper { display: flex; align-items: center; justify-content: space-between; gap: var(--space-xs); min-height: 48px; padding: var(--space-2xs); border: 1px solid var(--color-muted); border-radius: var(--radius-inner); background: var(--color-light); }
+.stepper__btn { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-lg); line-height: 1; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.stepper__btn:hover:not(:disabled) { background: var(--color-paper-3); }
+.stepper__btn:active:not(:disabled) { transform: translateY(1px); }
+.stepper__btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.stepper__btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.stepper output { min-width: var(--space-xl); text-align: center; font-weight: 500; font-variant-numeric: tabular-nums; }
+.form__check { display: flex; align-items: flex-start; gap: var(--space-sm); font-size: var(--text-sm); line-height: 1.45; color: var(--color-ink-2); cursor: pointer; }
+.form__check input { flex: 0 0 20px; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--color-accent); }
+.form__check input[aria-invalid="true"] { outline: 2px solid var(--color-error); outline-offset: 1px; }
+.form__submit { grid-column: 1 / -1; width: 100%; }
+.spinner { display: none; width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--color-accent-ink); border-top-color: transparent; animation: spin 0.8s linear infinite; }
+.btn.is-loading .spinner { display: inline-block; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.form__status { grid-column: 1 / -1; display: flex; flex-direction: column; gap: var(--space-2xs); padding: var(--space-md); border-radius: var(--radius-inner); background: var(--color-accent-soft); color: var(--color-ink); font-size: var(--text-sm); line-height: 1.45; }
+.form__status-title { font-weight: 500; }
+.request__inner > .light-toggle { top: calc(var(--space-2xl) * -1); right: var(--gutter); }
+/* ---------- visit ---------- */
+.visit { background: var(--color-paper-2); padding-block: var(--section-gap-s); }
+.visit__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-2xl); align-items: start; }
+.visit__place { display: flex; flex-direction: column; gap: var(--space-md); align-items: flex-start; min-width: 0; }
+.visit__address { font-size: var(--text-lg); line-height: 1.45; color: var(--color-ink); }
+.visit__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-sm); }
+.visit__facts { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); }
+.visit__facts > div { display: flex; flex-direction: column; gap: var(--space-2xs); padding-top: var(--space-sm); border-top: 1px solid var(--color-rule); min-width: 0; }
+.visit__facts dt { font-size: var(--text-sm); color: var(--color-ink-2); }
+.visit__facts dd { margin: 0; font-size: var(--text-md); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.visit__facts a { color: var(--color-ink); text-decoration-color: var(--color-rule); text-underline-offset: 0.2em; }
+.visit__facts a:hover { text-decoration-color: var(--color-accent); }
+
+/* ---------- footer ---------- */
+.footer { background: var(--color-ink); color: var(--color-ink-soft); padding-block: var(--space-3xl) var(--space-xl); font-size: var(--text-md); line-height: 1.55; }
+.footer__top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--gap-columns); }
+.footer .brand { color: var(--color-paper); }
+.footer .brand__name { font-size: var(--text-xl); }
+.footer .brand__meta { color: var(--color-ink-soft); }
+.footer__brand { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-md); }
+.footer__slogan { font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.2; letter-spacing: var(--tracking-display); color: var(--color-paper); }
+.socials { display: flex; gap: var(--space-xs); }
+.socials a { width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--radius-pill); color: var(--color-paper); box-shadow: inset 0 0 0 1px var(--color-ink-rule); transition: background-color var(--dur-short) var(--ease-out); }
+.socials a:hover { background: var(--color-ink-2); }
+.socials a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.footer__col h3 { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; letter-spacing: normal; line-height: 1.4; color: var(--color-paper); margin-bottom: var(--space-md); }
+.footer__col ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-xs); }
+.footer__col a { color: var(--color-ink-soft); text-decoration: none; }
+.footer__col a:hover { color: var(--color-paper); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-ink-rule); font-size: var(--text-xs); line-height: 1.5; }
+.footer__disclaimer { max-width: 78ch; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 72rem) {
+  .nav { display: none; }
+}
+@media (max-width: 60rem) {
+  .header__phone, .header__cta { display: none; }
+  .burger { display: inline-flex; }
+  .hero { min-height: 0; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-block: var(--space-xl); }
+  .about__grid, .offers__head, .activities__head, .activities__panel, .request__inner, .visit__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .hero__panel { height: 440px; padding: var(--space-md); }
+  .search { width: min(100%, 460px); padding: var(--space-lg); }
+  .offers__row { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
+  .offers__row--head { display: none; }
+  .offer { padding-block: var(--space-lg); }
+  .offer__cta { white-space: normal; }
+  .request__light, .request__inner > .light-toggle { display: none; }
+  .form { padding: var(--space-lg); }
+  .footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+  .footer__brand { grid-column: 1 / -1; }
+  .activities { padding-bottom: 0; }
+  .request { margin-top: 0; }
+}
+@media (max-width: 40rem) {
+  .hero__inner { gap: var(--space-md); padding-block: var(--space-md) var(--space-xs); }
+  .hero__copy { gap: var(--space-sm); }
+  .hero__foot { gap: var(--space-xs) var(--space-md); }
+  .hero__foot .btn { padding-inline: var(--space-md); }
+  .hero__panel { height: 490px; padding: var(--space-md); }
+  .search { width: min(100%, 300px); padding: var(--space-lg); gap: var(--space-sm); }
+  .search__fields { gap: var(--space-xs); }
+  .search__fields, .form, .visit__facts { grid-template-columns: minmax(0, 1fr); }
+  .form__group--full { grid-column: auto; }
+  .about__gallery { grid-template-columns: minmax(0, 1fr); }
+  .about__main { grid-column: auto; }
+  .room-grid { grid-template-columns: minmax(0, 1fr); }
+  .feature { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); }
+  .figure:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .slot { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .footer__top { grid-template-columns: minmax(0, 1fr); }
+  .kids { padding: var(--space-lg); }
+  .to-top { right: var(--space-md); bottom: var(--space-md); }
+}
+@media (max-width: 30rem) {
+  .figures { grid-template-columns: minmax(0, 1fr); }
+  .figure { padding-left: 0; border-left: 0; padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+  .figure:first-child { padding-top: 0; border-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .light-toggle { display: none; }
+  .skip, .btn, .header, .to-top, .tab, .offer, .burger, .burger span, .burger span::before, .burger span::after, .select select, .select__icon, .date input, .date__btn, .calendar__btn, .calendar__daybtn { transition: none; }
+  .spinner { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a class="brand" href="#top" aria-label="Elysees Dream Beach Hotel, наверх">
+      <span class="brand__name">Elysees Dream Beach</span>
+      <span class="brand__meta">4 звезды, Хургада</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#about">О отеле</a>
+      <a class="nav__link" href="#rooms">Номера</a>
+      <a class="nav__link" href="#booking">Бронирование</a>
+      <a class="nav__link" href="#activities">Активности</a>
+      <a class="nav__link" href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+201118864272">+20 11 1886 4272</a>
+      <a class="btn btn--quiet header__cta" href="#booking">Забронировать</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden>
+  <a href="#about">О отеле</a>
+  <a href="#rooms">Номера</a>
+  <a href="#booking">Бронирование</a>
+  <a href="#activities">Активности</a>
+  <a href="#contacts">Контакты</a>
+  <a class="mobile-menu__phone" href="tel:+201118864272">+20 11 1886 4272</a>
+  <a class="btn btn--primary" href="#booking">Забронировать</a>
+</nav>
+
+<main id="main">
+
+  <!-- HERO: Stage, paper left, live water light panel right -->
+  <section class="hero" aria-labelledby="hero-title" style="background-image: url(https://cf.bstatic.com/xdata/images/hotel/max1024x768/842174116.jpg?k=60d67b9b26b0dbbe2c4b029b6aac064c94f5c3bd46d7f1dde305034c6c51cd12&amp;o=);">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="hero-title">Elysees Dream Beach Hotel</h1>
+        <p class="lead hero__lead">Курорт на первой линии Красного моря, всё включено.</p>
+        <div class="hero__foot">
+          <a class="btn btn--quiet" href="#rooms">Смотреть номера</a>
+          <p class="hero__rating">Google 3.9, 1 802 отзыва</p>
+        </div>
+      </div>
+
+      <div class="hero__panel" data-water-scope>
+        <canvas class="light" data-water aria-hidden="true"></canvas>
+        <form class="search clear" id="hero-search" method="get" aria-labelledby="hero-search-title">
+          <h2 class="search__title" id="hero-search-title">Найдите свой номер</h2>
+          <div class="search__fields">
+            <div class="field">
+              <label for="hs-in">Заезд</label>
+              <div class="date">
+                <input type="date" id="hs-in" name="checkin" required>
+                <button class="date__btn" type="button" aria-label="Открыть календарь заезда"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="hs-out">Отъезд</label>
+              <div class="date">
+                <input type="date" id="hs-out" name="checkout" required>
+                <button class="date__btn" type="button" aria-label="Открыть календарь отъезда"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></button>
+              </div>
+            </div>
+            <div class="field field--full">
+              <label for="hs-guests">Гости</label>
+              <div class="select">
+                <select id="hs-guests" name="guests">
+                  <option>2 взрослых</option>
+                  <option>1 взрослый</option>
+                  <option>2 взрослых и 1 ребёнок</option>
+                  <option>2 взрослых и 2 детей</option>
+                </select>
+                <svg class="select__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn--primary search__submit">Найти номер</button>
+        </form>
+        <button class="light-toggle" type="button" data-water-toggle aria-pressed="false" hidden>
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+          <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+          <span>Пауза</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT: Split, story left, the hotel's own photos right -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="container about__grid">
+      <div class="about__copy">
+        <h2 id="about-title">Курорт на первой линии</h2>
+        <p>Elysees Dream Beach Hotel, 4 звезды, первая линия в Touristic Villages Хургады. Частный песчаный пляж, открытый бассейн и аквапарк, спа-центр, фитнес и сад.</p>
+        <p>Формат all inclusive: завтрак «шведский стол» или континентальный, Main Restaurant и бары у бассейна. Стойка регистрации работает круглосуточно, есть трансфер от аэропорта и обратно.</p>
+      </div>
+      <div class="about__gallery">
+        <figure class="about__main">
+          <div class="photo">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/842174116.jpg?k=60d67b9b26b0dbbe2c4b029b6aac064c94f5c3bd46d7f1dde305034c6c51cd12&amp;o=" width="722" height="480" alt="Пляж и территория Elysees Dream Beach Hotel в Хургаде (фото Booking.com)" loading="lazy">
+          </div>
+          <figcaption>Пляж и территория отеля, фото Booking.com</figcaption>
+        </figure>
+        <figure class="about__side">
+          <div class="photo">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/887868129.jpg?k=03003b2d215e1108833fbb48bba7a4fd6b7a54ea1772edb70c7c98fc1426f26c&amp;o=" width="1534" height="1024" alt="Открытый бассейн на территории отеля (фото Booking.com)" loading="lazy">
+          </div>
+          <figcaption>Бассейн</figcaption>
+        </figure>
+        <figure class="about__side">
+          <div class="photo">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/887868143.jpg?k=6cc2ca0ef3935c134733c8eb6a2b88184e29250ceef0761d4bb26461005a0519&amp;o=" width="1672" height="941" alt="Корпуса и бассейн Elysees Dream Beach Hotel (фото Booking.com)" loading="lazy">
+          </div>
+          <figcaption>Территория</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACTS: feature rows + the four real figures -->
+  <section class="facts" aria-labelledby="facts-title">
+    <div class="container">
+      <h2 class="facts__title" id="facts-title">Первая линия и всё включено</h2>
+      <ul class="features">
+        <li class="feature">
+          <h3>Первая линия</h3>
+          <p>Пляж в 80 м от Old Vic Beach, собственный выход к морю по мосту.</p>
+        </li>
+        <li class="feature">
+          <h3>Всё включено</h3>
+          <p>Формат all inclusive, Main Restaurant, бары у бассейна и в пляжной зоне.</p>
+        </li>
+        <li class="feature">
+          <h3>Спа и фитнес</h3>
+          <p>Спа-центр с массажем, сауной и парной, фитнес-центр, настольный теннис.</p>
+        </li>
+        <li class="feature">
+          <h3>Для семей</h3>
+          <p>Семейные номера, детский клуб и анимация (по данным отеля, уточняйте на сайте).</p>
+        </li>
+      </ul>
+      <ul class="figures" aria-label="Отель в цифрах">
+        <li class="figure">
+          <span class="figure__value">275+</span>
+          <span class="figure__label">номеров, по данным отеля</span>
+        </li>
+        <li class="figure">
+          <span class="figure__value">7.6</span>
+          <span class="figure__label">из 10 на Booking.com, 644 отзыва</span>
+        </li>
+        <li class="figure">
+          <span class="figure__value">5</span>
+          <span class="figure__label">зданий, по данным отеля</span>
+        </li>
+        <li class="figure">
+          <span class="figure__value">3 км</span>
+          <span class="figure__label">до аэропорта Хургада, Booking.com</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ROOMS: Catalogue grid with the filter tabs -->
+  <section class="rooms" id="rooms" aria-labelledby="rooms-title">
+    <div class="container">
+      <div class="rooms__head">
+        <div class="rooms__intro">
+          <h2 id="rooms-title">Четыре типа номеров</h2>
+          <p>Типы и виды по данным Booking.com. Площадь и цены уточняйте при бронировании.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Фильтр номеров по типу">
+          <button class="tab" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="rooms-grid" data-filter="all">Все</button>
+          <button class="tab" type="button" role="tab" id="tab-standard" aria-selected="false" aria-controls="rooms-grid" data-filter="standard" tabindex="-1">Standard</button>
+          <button class="tab" type="button" role="tab" id="tab-family" aria-selected="false" aria-controls="rooms-grid" data-filter="family" tabindex="-1">Family</button>
+          <button class="tab" type="button" role="tab" id="tab-apartment" aria-selected="false" aria-controls="rooms-grid" data-filter="apartment" tabindex="-1">Apartment</button>
+        </div>
+      </div>
+
+      <div class="room-grid" id="rooms-grid" role="tabpanel" aria-labelledby="tab-all">
+        <article class="room" data-type="deluxe">
+          <figure class="room__media">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/842174116.jpg?k=60d67b9b26b0dbbe2c4b029b6aac064c94f5c3bd46d7f1dde305034c6c51cd12&amp;o=" width="722" height="480" alt="Номер Deluxe с видом на море (фото Booking.com)" loading="lazy">
+            <figcaption class="room__badge">Вид на море</figcaption>
+          </figure>
+          <div class="room__body">
+            <h3 class="room__title">Deluxe Double Room · Sea View</h3>
+            <ul class="room__specs">
+              <li>1 большая двуспальная или 2 односпальные</li>
+              <li>2 гостя</li>
+              <li>Кондиционер</li>
+              <li>Телевизор, сейф</li>
+            </ul>
+            <p class="room__desc">Двухместный номер с видом на море, собственная ванная с душем и бесплатными туалетно-косметическими принадлежностями.</p>
+            <div class="room__foot">
+              <p class="room__price"><span>от</span> <strong>$65</strong> <span>/ ночь</span></p>
+              <a href="#booking" class="btn btn--quiet" data-room="Deluxe">Забронировать</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room" data-type="standard">
+          <figure class="room__media">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/934372181.jpg?k=6f9d068c3236b125264236173e830a7819e10a4abbb1a57d510165cad9149231&amp;o=" width="1672" height="941" alt="Стандартный номер (фото Booking.com)" loading="lazy">
+            <figcaption class="room__badge">Вид на море</figcaption>
+          </figure>
+          <div class="room__body">
+            <h3 class="room__title">Standard Double Room · Sea View</h3>
+            <ul class="room__specs">
+              <li>2 односпальные или 1 двуспальная</li>
+              <li>Кондиционер</li>
+            </ul>
+            <p class="room__desc">Уютный номер с видом на море для пар и тех, кто ценит простоту.</p>
+            <div class="room__foot">
+              <p class="room__price"><span>от</span> <strong>$65</strong> <span>/ ночь</span></p>
+              <a href="#booking" class="btn btn--quiet" data-room="Standard">Забронировать</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room" data-type="family">
+          <figure class="room__media">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/934378927.jpg?k=7a6d8bd4d241f783f56ba43dacefc44b80e8efe1faad0fa7bf53abd25009640d&amp;o=" width="1672" height="941" alt="Семейный номер (фото Booking.com)" loading="lazy">
+            <figcaption class="room__badge">Вид на бассейн</figcaption>
+          </figure>
+          <div class="room__body">
+            <h3 class="room__title">Double Room · Pool View</h3>
+            <ul class="room__specs">
+              <li>2 односпальные или 1 двуспальная</li>
+            </ul>
+            <p class="room__desc">Номер с видом на бассейн, удобен для семей с детьми.</p>
+            <div class="room__foot">
+              <p class="room__price"><span>от</span> <strong>$65</strong> <span>/ ночь</span></p>
+              <a href="#booking" class="btn btn--quiet" data-room="Family">Забронировать</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="room" data-type="apartment">
+          <figure class="room__media">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/934380510.jpg?k=699b94f29b0ccbf0dfb1fc2058efb0bb2879515bc54f75c290ab93220a642677&amp;o=" width="1672" height="941" alt="Апартаменты с 2 спальнями (фото Booking.com)" loading="lazy">
+            <figcaption class="room__badge">Вид на море</figcaption>
+          </figure>
+          <div class="room__body">
+            <h3 class="room__title">2-Bedroom Apartment · Sea View</h3>
+            <ul class="room__specs">
+              <li>1 большая двуспальная, 2 односпальные, диван-кровать</li>
+            </ul>
+            <p class="room__desc">Апартаменты с двумя спальнями и видом на море. Есть также вариант с 3 спальнями.</p>
+            <div class="room__foot">
+              <p class="room__price"><span>от</span> <strong>$65</strong> <span>/ ночь</span></p>
+              <a href="#booking" class="btn btn--quiet" data-room="Apartment">Забронировать</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS: the six booking platforms as a ruled list -->
+  <section class="offers" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="offers__head">
+        <h2 id="booking-title">Сравните цены и оставьте заявку</h2>
+        <p class="offers__lead">Цены меняются по датам. Сравните предложения на площадках и оформите заявку напрямую.</p>
+      </div>
+      <ul class="offers__list" aria-label="Предложения площадок бронирования">
+        <li class="offers__row offers__row--head" aria-hidden="true">
+          <span>Площадка</span><span>Оценка и отзывы</span><span>Цена за ночь</span><span></span>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://www.booking.com/hotel/eg/elysees-hurghada-by-amarina.ru.html" target="_blank" rel="noopener">
+            <span class="offer__name">Booking.com <span class="offer__tag">Оценка 7.6</span></span>
+            <span class="offer__meta">644 отзыва, оценка 7.6 из 10</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://www.tripadvisor.ru/Search?q=Elysees+Dream+Beach+Hotel+Hurghada" target="_blank" rel="noopener">
+            <span class="offer__name">TripAdvisor <span class="offer__tag">7.6 / 10</span></span>
+            <span class="offer__meta">644 отзыва, поиск по названию</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://www.google.com/travel/search?q=Elysees%20Dream%20Beach%20Hotel%20Hurghada" target="_blank" rel="noopener">
+            <span class="offer__name">Google Hotels <span class="offer__tag">3.9 из 5</span></span>
+            <span class="offer__meta">1 802 отзыва, сравнение цен</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://www.wego.ru/search?q=Elysees+Dream+Beach+Hotel" target="_blank" rel="noopener">
+            <span class="offer__name">Wego <span class="offer__tag">Сравнение</span></span>
+            <span class="offer__meta">Поиск по всем площадкам</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://www.topHotels.ru" target="_blank" rel="noopener">
+            <span class="offer__name">TopHotels <span class="offer__tag">4.0 из 5</span></span>
+            <span class="offer__meta">1 013 отзывов, ссылка на поиск на сайте</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+        <li>
+          <a class="offer offers__row" href="https://ostrovok.ru/" target="_blank" rel="noopener">
+            <span class="offer__name">Ostrovok <span class="offer__tag">Бронь</span></span>
+            <span class="offer__meta">Поиск по отелю на сайте</span>
+            <span class="offer__price">от $65 <span>/ ночь</span></span>
+            <span class="offer__cta">Перейти к предложению</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES: Switcher, schedule rows beside a photo that changes with the tab -->
+  <section class="activities" id="activities" aria-labelledby="act-title">
+    <div class="container">
+      <div class="activities__head">
+        <h2 id="act-title">День в отеле</h2>
+        <p class="activities__lead">Расписание ориентировочное, уточняйте на стойке ресепшн. Основные сервисы по данным Booking.com.</p>
+      </div>
+      <div class="tabs activities__tabs" role="tablist" aria-label="Расписание">
+        <button class="tab" type="button" role="tab" id="act-tab-day" aria-selected="true" aria-controls="panel-day" data-panel="day">День</button>
+        <button class="tab" type="button" role="tab" id="act-tab-food" aria-selected="false" aria-controls="panel-food" data-panel="food" tabindex="-1">Питание</button>
+        <button class="tab" type="button" role="tab" id="act-tab-evening" aria-selected="false" aria-controls="panel-evening" data-panel="evening" tabindex="-1">Вечер</button>
+      </div>
+
+      <div class="activities__stage">
+        <div class="activities__panel" id="panel-day" role="tabpanel" aria-labelledby="act-tab-day">
+          <div class="slots">
+            <div class="slot">
+              <p class="slot__time">07:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Аквааэробика у бассейна</p>
+                <p class="slot__desc">Лёгкая разминка с видом на море.</p>
+                <p class="slot__where">Открытый бассейн</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">10:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Kids Club (3-12 лет)</p>
+                <p class="slot__desc">Занятия и игры для детей, часть 1.</p>
+                <p class="slot__where">Детская зона</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">14:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Водные горки и дневная анимация</p>
+                <p class="slot__desc">Аквапарк и игры у бассейна. Kids Club, часть 2, до 16:00.</p>
+                <p class="slot__where">Аквапарк, бассейн</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">17:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Йога и релакс на закате</p>
+                <p class="slot__desc">Спокойная практика у моря. Спа-центр и массаж по записи.</p>
+                <p class="slot__where">Пляж, спа</p>
+              </div>
+            </div>
+          </div>
+          <figure class="activities__photo">
+            <div class="photo">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/934378927.jpg?k=7a6d8bd4d241f783f56ba43dacefc44b80e8efe1faad0fa7bf53abd25009640d&amp;o=" width="1672" height="941" alt="Лобби отеля Elysees Dream Beach Hotel (фото Booking.com)" loading="lazy">
+            </div>
+            <figcaption>Лобби отеля</figcaption>
+          </figure>
+        </div>
+
+        <div class="activities__panel" id="panel-food" role="tabpanel" aria-labelledby="act-tab-food">
+          <div class="slots">
+            <div class="slot">
+              <p class="slot__time">07:00-10:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Завтрак</p>
+                <p class="slot__desc">Шведский стол или континентальный завтрак.</p>
+                <p class="slot__where">Main Restaurant</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">12:30-14:30</p>
+              <div class="slot__body">
+                <p class="slot__title">Lunch</p>
+                <p class="slot__desc">Обед по системе all inclusive.</p>
+                <p class="slot__where">Main Restaurant</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">15:00-18:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Снек-бар и напитки</p>
+                <p class="slot__desc">Лёгкие закуски и напитки в течение дня.</p>
+                <p class="slot__where">Бар у бассейна, пляжный бар</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">18:30-21:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Dinner</p>
+                <p class="slot__desc">Ужин в ресторане, халяль-варианты по запросу.</p>
+                <p class="slot__where">Main Restaurant</p>
+              </div>
+            </div>
+          </div>
+          <figure class="activities__photo">
+            <div class="photo">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/887868514.jpg?k=b9ffc527c1ac9202792b2634149f9e569fe3870d9776df5f4ab0be7cb9117ca3&amp;o=" width="1919" height="1080" alt="Шведский стол в ресторане отеля (фото Booking.com)" loading="lazy">
+            </div>
+            <figcaption>Шведский стол, Main Restaurant</figcaption>
+          </figure>
+        </div>
+
+        <div class="activities__panel" id="panel-evening" role="tabpanel" aria-labelledby="act-tab-evening">
+          <div class="slots">
+            <div class="slot">
+              <p class="slot__time">19:00</p>
+              <div class="slot__body">
+                <p class="slot__title">Вечернее шоу</p>
+                <p class="slot__desc">Развлекательная программа на сцене.</p>
+                <p class="slot__where">Главная сцена</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">20:30</p>
+              <div class="slot__body">
+                <p class="slot__title">Караоке и kids disco</p>
+                <p class="slot__desc">Для детей диско, для взрослых караоке.</p>
+                <p class="slot__where">Бар, детская зона</p>
+              </div>
+            </div>
+            <div class="slot">
+              <p class="slot__time">21:30</p>
+              <div class="slot__body">
+                <p class="slot__title">Тематический ужин</p>
+                <p class="slot__desc">Вечер с живой музыкой по расписанию.</p>
+                <p class="slot__where">Ресторан</p>
+              </div>
+            </div>
+          </div>
+          <figure class="activities__photo">
+            <div class="photo">
+              <img src="https://cf.bstatic.com/xdata/images/hotel/max1920x1080/846033126.jpg?k=3eb0d8b8caceec7b0569408807d9b269b4d876f1ba50c805f18d1fd566760572&amp;o=" width="1067" height="800" alt="Вход в отель вечером (фото Booking.com)" loading="lazy">
+            </div>
+            <figcaption>Вход в отель вечером</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="kids">
+        <div>
+          <h3>Kids Club 10:00-12:00 и 14:00-16:00</h3>
+          <p>Детские занятия и игры для гостей 3-12 лет.</p>
+        </div>
+        <a href="#booking" class="btn btn--quiet">Спросить о детях</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REQUEST: the second lit ground, clear form panel over the water light -->
+  <section class="request" id="booking" aria-labelledby="request-title" data-water-scope>
+    <canvas class="light request__light" data-water aria-hidden="true"></canvas>
+    <div class="container request__inner">
+      <div class="request__copy">
+        <h2 id="request-title">Подберём номер и пришлём предложение</h2>
+        <p class="request__lead">Оставьте контакты и даты. Мы ответим в течение рабочего дня.</p>
+        <ul class="perks">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Подбор типа номера под состав гостей</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Трансфер от и до аэропорта</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Особые пожелания учтём заранее</li>
+        </ul>
+      </div>
+
+      <form class="form clear" id="booking-form" method="get" novalidate data-endpoint="">
+        <div class="form__group">
+          <label class="form__label" for="f-name">Имя</label>
+          <input class="form__input" id="f-name" name="name" type="text" autocomplete="name" required>
+          <span class="form__error" id="e-name" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="f-email">Email</label>
+          <input class="form__input" id="f-email" name="email" type="email" autocomplete="email" required>
+          <span class="form__error" id="e-email" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="f-phone">Телефон</label>
+          <input class="form__input" id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000 00 00" required>
+          <span class="form__error" id="e-phone" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="f-type">Тип номера</label>
+          <div class="select">
+            <select class="form__input" id="f-type" name="room">
+              <option value="">Выберите тип</option>
+              <option value="Standard">Standard</option>
+              <option value="Deluxe">Deluxe</option>
+              <option value="Family">Family</option>
+              <option value="Apartment">1-2 Bedroom Apartment</option>
+            </select>
+            <svg class="select__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+          <span class="form__error" id="e-room" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="f-in">Заезд</label>
+          <div class="date">
+            <input class="form__input" id="f-in" name="checkin" type="date" required>
+            <button class="date__btn" type="button" aria-label="Открыть календарь заезда"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></button>
+          </div>
+          <span class="form__error" id="e-in" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <label class="form__label" for="f-out">Отъезд</label>
+          <div class="date">
+            <input class="form__input" id="f-out" name="checkout" type="date" required>
+            <button class="date__btn" type="button" aria-label="Открыть календарь отъезда"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></button>
+          </div>
+          <span class="form__error" id="e-out" aria-live="polite"></span>
+        </div>
+        <div class="form__group">
+          <span class="form__label" id="lbl-adults">Взрослые</span>
+          <div class="stepper" role="group" aria-labelledby="lbl-adults">
+            <button type="button" class="stepper__btn" data-step="adults" data-dir="-1" aria-label="Уменьшить взрослых">−</button>
+            <output id="adults" aria-live="polite">2</output>
+            <button type="button" class="stepper__btn" data-step="adults" data-dir="1" aria-label="Увеличить взрослых">+</button>
+          </div>
+        </div>
+        <div class="form__group">
+          <span class="form__label" id="lbl-kids">Дети (3-12 лет)</span>
+          <div class="stepper" role="group" aria-labelledby="lbl-kids">
+            <button type="button" class="stepper__btn" data-step="kids" data-dir="-1" aria-label="Уменьшить детей">−</button>
+            <output id="kids" aria-live="polite">0</output>
+            <button type="button" class="stepper__btn" data-step="kids" data-dir="1" aria-label="Увеличить детей">+</button>
+          </div>
+        </div>
+        <div class="form__group form__group--full">
+          <label class="form__label" for="f-wishes">Пожелания</label>
+          <textarea class="form__input" id="f-wishes" name="wishes" placeholder="Например: номер на высоком этаже, вид на море, детская кроватка"></textarea>
+        </div>
+        <div class="form__group form__group--full">
+          <label class="form__check"><input type="checkbox" id="f-consent" name="consent" required> <span>Согласен(-на) на обработку персональных данных для подбора номера.</span></label>
+          <span class="form__error" id="e-consent" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn btn--primary form__submit" id="submit-btn"><span class="spinner" aria-hidden="true"></span><span class="btn__label">Отправить заявку</span></button>
+
+        <div class="form__status" id="success" role="status" aria-live="polite" hidden>
+          <p class="form__status-title">Форма пока не подключена</p>
+          <p>Заявка не отправлена: данные остались в полях. Отправка заработает, когда форму подключат к почте или CRM.</p>
+        </div>
+      </form>
+      <button class="light-toggle" type="button" data-water-toggle aria-pressed="false" hidden>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+        <span>Пауза</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- VISIT: hours, address, the way there and the booking again -->
+  <section class="visit" aria-labelledby="visit-title">
+    <div class="container visit__grid">
+      <div class="visit__place">
+        <h2 id="visit-title">Touristic Villages, Хургада</h2>
+        <p class="visit__address">Sheraton Rd, Mamsha Street<br>Hurghada, 611111, Red Sea</p>
+        <div class="visit__actions">
+          <a class="btn btn--primary" href="#booking">Забронировать</a>
+          <a class="btn btn--quiet" href="https://www.google.com/maps/search/?api=1&amp;query=Elysees+Dream+Beach+Hotel+Hurghada" target="_blank" rel="noopener">Открыть на карте</a>
+        </div>
+      </div>
+      <dl class="visit__facts">
+        <div>
+          <dt>Заезд</dt>
+          <dd>с 14:00</dd>
+        </div>
+        <div>
+          <dt>Отъезд</dt>
+          <dd>до 12:00</dd>
+        </div>
+        <div>
+          <dt>Телефон</dt>
+          <dd><a href="tel:+201118864272">+20 11 1886 4272</a></dd>
+        </div>
+        <div>
+          <dt>Дорога</dt>
+          <dd>3 км до аэропорта Хургада, трансфер от отеля</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="brand" aria-label="Elysees Dream Beach Hotel, наверх">
+          <span class="brand__name">Elysees Dream Beach</span>
+          <span class="brand__meta">4 звезды, By AMARINA</span>
+        </a>
+        <p class="footer__slogan">Море начинается у порога.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram отеля"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="Facebook отеля"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h3>Навигация</h3>
+        <ul>
+          <li><a href="#about">О отеле</a></li>
+          <li><a href="#rooms">Номера</a></li>
+          <li><a href="#booking">Бронирование</a></li>
+          <li><a href="#activities">Активности</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Бронирование</h3>
+        <ul>
+          <li><a href="https://www.booking.com/hotel/eg/elysees-hurghada-by-amarina.ru.html" target="_blank" rel="noopener">Booking.com</a></li>
+          <li><a href="https://www.tripadvisor.ru/Search?q=Elysees+Dream+Beach+Hotel+Hurghada" target="_blank" rel="noopener">TripAdvisor</a></li>
+          <li><a href="https://www.google.com/travel/search?q=Elysees%20Dream%20Beach%20Hotel%20Hurghada" target="_blank" rel="noopener">Google Hotels</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Контакты</h3>
+        <ul>
+          <li>Sheraton Rd, Mamsha Street<br>Hurghada, 611111, Red Sea</li>
+          <li><a href="tel:+201118864272">+20 11 1886 4272</a></li>
+          <li><a href="mailto:info@elyseesdreambeachhotel.com">info@elyseesdreambeachhotel.com</a></li>
+          <li><a href="https://elyseesdreambeachhotel.com" target="_blank" rel="noopener">elyseesdreambeachhotel.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__disclaimer">Информация носит справочный характер, цены уточняйте на сайтах бронирования. Адрес и телефон по данным Booking.com.</p>
+      <p>© 2026 Elysees Dream Beach Hotel</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Наверх" hidden>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(() => {
+  const reduceQuery = matchMedia('(prefers-reduced-motion: reduce)');
+  const reduce = () => reduceQuery.matches;
+
+  /* header state and back-to-top */
+  const header = document.querySelector('.header');
+  const toTop = document.getElementById('to-top');
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const y = window.scrollY;
+      header.classList.toggle('header--scrolled', y > 16);
+      toTop.hidden = y < 800;
+      ticking = false;
+    });
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' }));
+
+  /* mobile menu */
+  const burger = document.querySelector('.burger');
+  const menu = document.getElementById('mobile-menu');
+  const setMenu = (open) => {
+    menu.hidden = !open;
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) { const first = menu.querySelector('a'); if (first) first.focus({ preventScroll: true }); }
+    else { burger.focus({ preventScroll: true }); }
+  };
+  burger.addEventListener('click', () => setMenu(menu.hidden));
+  menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) setMenu(false); });
+
+  /* tabs: shared keyboard behaviour */
+  const wireTabs = (tablist, tabs, onSelect) => {
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => onSelect(tab));
+      tab.addEventListener('keydown', (e) => {
+        const i = tabs.indexOf(tab);
+        let next = null;
+        if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+        else if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (e.key === 'Home') next = tabs[0];
+        else if (e.key === 'End') next = tabs[tabs.length - 1];
+        if (!next) return;
+        e.preventDefault();
+        onSelect(next);
+        next.focus();
+      });
+    });
+  };
+
+  /* room filter tabs */
+  const roomTabs = [...document.querySelectorAll('#rooms .tab')];
+  const rooms = [...document.querySelectorAll('.room')];
+  const roomsGrid = document.getElementById('rooms-grid');
+  wireTabs(document.getElementById('rooms'), roomTabs, (tab) => {
+    const f = tab.dataset.filter;
+    roomTabs.forEach((t) => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    roomsGrid.setAttribute('aria-labelledby', tab.id);
+    rooms.forEach((r) => { r.hidden = !(f === 'all' || r.dataset.type === f || (f === 'family' && r.dataset.type === 'deluxe')); });
+  });
+
+  /* activities switcher */
+  const actTabs = [...document.querySelectorAll('#activities .tab')];
+  const panels = [...document.querySelectorAll('.activities__panel')];
+  const selectAct = (tab) => {
+    actTabs.forEach((t) => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+    panels.forEach((p) => { p.hidden = p.id !== 'panel-' + tab.dataset.panel; });
+  };
+  panels.forEach((p, i) => { if (i > 0) p.hidden = true; });
+  wireTabs(document.getElementById('activities'), actTabs, selectAct);
+
+  /* steppers */
+  const counts = { adults: 2, kids: 0 };
+  const limits = { adults: [1, 6], kids: [0, 4] };
+  const syncStepper = (key) => {
+    const out = document.getElementById(key);
+    out.textContent = String(counts[key]);
+    document.querySelectorAll('.stepper__btn[data-step="' + key + '"]').forEach((b) => {
+      b.disabled = Number(b.dataset.dir) < 0 ? counts[key] <= limits[key][0] : counts[key] >= limits[key][1];
+    });
+  };
+  document.querySelectorAll('.stepper__btn').forEach((btn) => btn.addEventListener('click', () => {
+    const key = btn.dataset.step;
+    counts[key] = Math.min(limits[key][1], Math.max(limits[key][0], counts[key] + Number(btn.dataset.dir)));
+    syncStepper(key);
+  }));
+  syncStepper('adults');
+  syncStepper('kids');
+
+  /* booking form: validation, honest status while no endpoint is wired */
+  const form = document.getElementById('booking-form');
+  const fIn = document.getElementById('f-in');
+  const fOut = document.getElementById('f-out');
+  const consent = document.getElementById('f-consent');
+  const statusBox = document.getElementById('success');
+  const today = new Date().toISOString().slice(0, 10);
+  fIn.min = today;
+  fOut.min = today;
+
+  const rules = {
+    'f-name': (v) => v.trim().length >= 2 || 'Укажите имя',
+    'f-email': (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || 'Проверьте email',
+    'f-phone': (v) => /^\+?[0-9\s()-]{8,}$/.test(v) || 'Укажите телефон',
+    'f-type': (v) => !!v || 'Выберите тип номера',
+    'f-in': (v) => !!v || 'Выберите дату заезда',
+    'f-out': (v) => {
+      if (!v) return 'Выберите дату отъезда';
+      if (fIn.value && v < fIn.value) return 'Дата отъезда не раньше заезда';
+      return true;
+    }
+  };
+  const errIds = { 'f-name': 'e-name', 'f-email': 'e-email', 'f-phone': 'e-phone', 'f-type': 'e-room', 'f-in': 'e-in', 'f-out': 'e-out' };
+
+  function validateField(id) {
+    const el = document.getElementById(id);
+    const res = rules[id](el.value);
+    const msg = res === true ? '' : res;
+    document.getElementById(errIds[id]).textContent = msg;
+    el.setAttribute('aria-invalid', String(!!msg));
+    return !msg;
+  }
+
+  fIn.addEventListener('change', () => {
+    fOut.min = fIn.value || today;
+    if (fOut.value && fOut.value <= fIn.value) fOut.value = '';
+    if (fOut.getAttribute('aria-invalid') === 'true') validateField('f-out');
+  });
+  Object.keys(rules).forEach((id) => {
+    const el = document.getElementById(id);
+    el.addEventListener('blur', () => validateField(id));
+    el.addEventListener('input', () => { if (el.getAttribute('aria-invalid') === 'true') validateField(id); });
+  });
+  fOut.addEventListener('change', () => validateField('f-out'));
+  consent.addEventListener('change', () => {
+    document.getElementById('e-consent').textContent = consent.checked ? '' : 'Нужно согласие';
+    consent.setAttribute('aria-invalid', String(!consent.checked));
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    statusBox.hidden = true;
+    let ok = true;
+    let first = null;
+    Object.keys(rules).forEach((id) => {
+      if (!validateField(id)) { ok = false; first = first || document.getElementById(id); }
+    });
+    if (!consent.checked) {
+      ok = false;
+      document.getElementById('e-consent').textContent = 'Нужно согласие';
+      consent.setAttribute('aria-invalid', 'true');
+      first = first || consent;
+    }
+    if (!ok) { first.focus(); return; }
+
+    /* no endpoint yet: say so plainly, never print a success state */
+    if (!form.dataset.endpoint) {
+      statusBox.hidden = false;
+      statusBox.scrollIntoView({ block: 'nearest', behavior: reduce() ? 'auto' : 'smooth' });
+      return;
+    }
+    /* when an endpoint is wired: POST new FormData(form) to form.dataset.endpoint here,
+       show the status only on a real response, and set aria-busy on #submit-btn while it runs */
+  });
+
+  /* room button preselects the room type in the form */
+  document.querySelectorAll('.room__foot a[data-room]').forEach((btn) => btn.addEventListener('click', () => {
+    const select = document.getElementById('f-type');
+    const map = { Deluxe: 'Deluxe', Standard: 'Standard', Family: 'Family', Apartment: 'Apartment' };
+    select.value = map[btn.dataset.room] || '';
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+    if (select.getAttribute('aria-invalid') === 'true') validateField('f-type');
+  }));
+
+  /* hero search: validate dates, copy them into the request form, go to it */
+  const heroForm = document.getElementById('hero-search');
+  heroForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const hsIn = document.getElementById('hs-in');
+    const hsOut = document.getElementById('hs-out');
+    const inVal = hsIn.value;
+    const outVal = hsOut.value;
+    if (inVal && outVal && outVal <= inVal) {
+      hsOut.setCustomValidity('Дата отъезда не раньше заезда');
+      heroForm.reportValidity();
+      return;
+    }
+    hsOut.setCustomValidity('');
+    if (inVal) fIn.value = inVal;
+    fIn.dispatchEvent(new Event('change'));
+    if (outVal) fOut.value = outVal;
+    document.getElementById('booking').scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth' });
+  });
+
+  /* custom calendars: one popup, driven by the native date inputs through value + input/change events */
+  const MONTHS = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+  const WEEKDAYS = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+  const CAL_PAIRS = { 'hs-in': 'hs-out', 'hs-out': 'hs-in', 'f-in': 'f-out', 'f-out': 'f-in' };
+  const pad2 = (n) => String(n).padStart(2, '0');
+  const toIso = (d) => d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  const fromIso = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const calState = { input: null, cal: null, viewY: 0, viewM: 0 };
+
+  const hsIn = document.getElementById('hs-in');
+  const hsOut = document.getElementById('hs-out');
+  hsIn.min = today;
+  hsOut.min = today;
+  hsIn.addEventListener('change', () => {
+    const picked = fromIso(hsIn.value);
+    const base = fromIso(today);
+    hsOut.min = toIso(picked && addDays(picked, 1) > base ? addDays(picked, 1) : base);
+    if (hsOut.value && hsOut.value <= hsIn.value) hsOut.value = '';
+    hsOut.setCustomValidity('');
+  });
+  hsOut.addEventListener('change', () => hsOut.setCustomValidity(''));
+
+  function calBounds(input) {
+    const base = fromIso(input.min) || fromIso(today);
+    let min = base > fromIso(today) ? base : fromIso(today);
+    if (/out$/.test(input.id)) {
+      const p = document.getElementById(CAL_PAIRS[input.id]);
+      const pv = p ? fromIso(p.value) : null;
+      if (pv) { const after = addDays(pv, 1); if (after > min) min = after; }
+    }
+    return { min };
+  }
+
+  function ensureCal() {
+    if (calState.cal) return calState.cal;
+    const cal = document.createElement('div');
+    cal.className = 'calendar';
+    cal.setAttribute('role', 'dialog');
+    cal.setAttribute('aria-label', 'Выбор даты');
+    cal.hidden = true;
+    cal.innerHTML = '<div class="calendar__head"><button type="button" class="calendar__btn" data-nav="-1" aria-label="Предыдущий месяц"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><p class="calendar__title" aria-live="polite"></p><button type="button" class="calendar__btn" data-nav="1" aria-label="Следующий месяц"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div><div class="calendar__week" aria-hidden="true">' + WEEKDAYS.map((w) => '<span>' + w + '</span>').join('') + '</div><div class="calendar__grid" role="grid" aria-label="Дни месяца"></div>';
+    document.body.appendChild(cal);
+    cal.addEventListener('click', onCalClick);
+    cal.addEventListener('keydown', onCalKey);
+    calState.cal = cal;
+    return cal;
+  }
+
+  function renderCal() {
+    const { cal, input } = calState;
+    if (!cal || !input) return;
+    cal.querySelector('.calendar__title').textContent = MONTHS[calState.viewM] + ' ' + calState.viewY;
+    const grid = cal.querySelector('.calendar__grid');
+    const first = new Date(calState.viewY, calState.viewM, 1);
+    const lead = (first.getDay() + 6) % 7;
+    const total = new Date(calState.viewY, calState.viewM + 1, 0).getDate();
+    const { min } = calBounds(input);
+    const partner = document.getElementById(CAL_PAIRS[input.id] || '');
+    const isOut = /out$/.test(input.id);
+    const startV = isOut ? fromIso(partner && partner.value) : fromIso(input.value);
+    const endV = isOut ? fromIso(input.value) : fromIso(partner && partner.value);
+    const selIso = input.value;
+    let html = '';
+    for (let i = 0; i < lead; i++) html += '<span class="calendar__blank" aria-hidden="true"></span>';
+    for (let d = 1; d <= total; d++) {
+      const date = new Date(calState.viewY, calState.viewM, d);
+      const iso = toIso(date);
+      const cls = ['calendar__daybtn'];
+      if (iso === selIso) cls.push('is-selected');
+      if (startV && endV && iso === toIso(startV)) cls.push('is-start');
+      if (startV && endV && iso === toIso(endV)) cls.push('is-end');
+      if (startV && endV && date > startV && date < endV) cls.push('is-in-range');
+      if (iso === today) cls.push('is-today');
+      const off = date < min;
+      html += '<button type="button" class="' + cls.join(' ') + '" data-date="' + iso + '"' + (off ? ' disabled' : '') + ' aria-label="' + d + ' ' + MONTHS[calState.viewM].toLowerCase() + ' ' + calState.viewY + '" aria-pressed="' + (iso === selIso ? 'true' : 'false') + '"' + (iso === today ? ' aria-current="date"' : '') + '>' + d + '</button>';
+    }
+    grid.innerHTML = html;
+  }
+
+  function focusCalDay(iso) {
+    const { cal } = calState;
+    if (!cal) return;
+    const target = cal.querySelector('[data-date="' + iso + '"]');
+    if (target && !target.disabled) { target.focus({ preventScroll: true }); return; }
+    const first = cal.querySelector('.calendar__daybtn:not(:disabled)');
+    if (first) first.focus({ preventScroll: true });
+  }
+
+  function showCalMonth(y, m, day) {
+    calState.viewY = y; calState.viewM = m;
+    renderCal();
+    const total = new Date(y, m + 1, 0).getDate();
+    const d = new Date(y, m, Math.min(Math.max(day || 1, 1), total));
+    const { min } = calBounds(calState.input);
+    if (d < min) focusCalDay(toIso(min)); else focusCalDay(toIso(d));
+  }
+
+  function placeCal() {
+    const { cal, input } = calState;
+    if (!cal || !input || cal.hidden) return;
+    const r = input.getBoundingClientRect();
+    const cw = cal.offsetWidth, ch = cal.offsetHeight;
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const left = Math.min(Math.max(8, r.left), Math.max(8, vw - cw - 8));
+    let top = r.bottom + 8;
+    if (top + ch > vh - 8) top = Math.max(8, r.top - ch - 8);
+    cal.style.left = left + 'px';
+    cal.style.top = top + 'px';
+  }
+
+  function openCal(input) {
+    const cal = ensureCal();
+    const todayD = fromIso(today);
+    const { min } = calBounds(input);
+    const picked = fromIso(input.value);
+    const base = picked && picked >= todayD ? picked : min;
+    calState.input = input;
+    calState.viewY = base.getFullYear();
+    calState.viewM = base.getMonth();
+    cal.hidden = false;
+    cal.style.visibility = 'hidden';
+    cal.style.left = '0px'; cal.style.top = '0px';
+    renderCal();
+    placeCal();
+    cal.style.visibility = '';
+    const firstOfView = new Date(calState.viewY, calState.viewM, 1);
+    focusCalDay(toIso(picked && picked >= min ? picked : (min > firstOfView ? min : firstOfView)));
+  }
+
+  function closeCal(refocus) {
+    const { cal, input } = calState;
+    if (!cal || cal.hidden) return;
+    cal.hidden = true;
+    if (refocus && input) input.focus({ preventScroll: true });
+  }
+
+  function chooseDate(iso) {
+    const { input } = calState;
+    if (!input) return;
+    const partner = document.getElementById(CAL_PAIRS[input.id] || '');
+    input.value = iso;
+    input.setCustomValidity('');
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    input.dispatchEvent(new Event('change', { bubbles: true }));
+    if (partner) partner.setCustomValidity('');
+    const isOut = /out$/.test(input.id);
+    closeCal(false);
+    if (!isOut && partner && !partner.value) { openCal(partner); return; }
+    input.focus({ preventScroll: true });
+  }
+
+  function onCalClick(e) {
+    const nav = e.target.closest('[data-nav]');
+    if (nav) {
+      const d = new Date(calState.viewY, calState.viewM + Number(nav.dataset.nav), 1);
+      showCalMonth(d.getFullYear(), d.getMonth(), 1);
+      return;
+    }
+    const day = e.target.closest('[data-date]');
+    if (day && !day.disabled) chooseDate(day.dataset.date);
+  }
+
+  function onCalKey(e) {
+    const day = e.target.closest('[data-date]');
+    if (e.key === 'Escape') { e.preventDefault(); closeCal(true); return; }
+    if (!day) return;
+    const d = fromIso(day.dataset.date);
+    let next = null;
+    if (e.key === 'ArrowLeft') next = addDays(d, -1);
+    else if (e.key === 'ArrowRight') next = addDays(d, 1);
+    else if (e.key === 'ArrowUp') next = addDays(d, -7);
+    else if (e.key === 'ArrowDown') next = addDays(d, 7);
+    else if (e.key === 'Home') next = addDays(d, -((d.getDay() + 6) % 7));
+    else if (e.key === 'End') next = addDays(d, 6 - ((d.getDay() + 6) % 7));
+    else if (e.key === 'PageUp') next = new Date(d.getFullYear(), d.getMonth() - 1, 1);
+    else if (e.key === 'PageDown') next = new Date(d.getFullYear(), d.getMonth() + 1, 1);
+    if (!next) return;
+    e.preventDefault();
+    showCalMonth(next.getFullYear(), next.getMonth(), next.getDate());
+  }
+
+  document.querySelectorAll('input[type="date"]').forEach((input) => {
+    input.addEventListener('click', () => openCal(input));
+    input.addEventListener('keydown', (e) => {
+      if (e.altKey && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) { e.preventDefault(); openCal(input); }
+    });
+    const wrap = input.closest('.date');
+    const btn = wrap ? wrap.querySelector('.date__btn') : null;
+    if (btn) btn.addEventListener('click', () => {
+      if (calState.input === input && calState.cal && !calState.cal.hidden) closeCal(true);
+      else openCal(input);
+    });
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (!calState.cal || calState.cal.hidden) return;
+    if (calState.cal.contains(e.target) || e.target.closest('.date')) return;
+    closeCal(false);
+  });
+  document.addEventListener('focusin', (e) => {
+    if (!calState.cal || calState.cal.hidden) return;
+    if (calState.cal.contains(e.target) || e.target.closest('.date')) return;
+    closeCal(false);
+  });
+  addEventListener('scroll', () => { if (calState.cal && !calState.cal.hidden) placeCal(); }, { passive: true });
+  addEventListener('resize', () => { if (calState.cal && !calState.cal.hidden) placeCal(); });
+
+  /* Refract light: water caustics drawn live, colours read from the CSS tokens */
+  const rgbCache = {};
+  function readToken(name) {
+    const raw = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    if (rgbCache[raw]) return rgbCache[raw];
+    const m = /oklch\(\s*([\d.]+)%\s+([\d.]+)\s+([\d.]+)/.exec(raw);
+    let rgb = [128, 170, 180];
+    if (m) {
+      const L = parseFloat(m[1]) / 100, C = parseFloat(m[2]), H = parseFloat(m[3]) * Math.PI / 180;
+      const a = C * Math.cos(H), b = C * Math.sin(H);
+      const l_ = L + 0.3963377774 * a + 0.2158037573 * b;
+      const m_ = L - 0.1055613458 * a - 0.0638541728 * b;
+      const s_ = L - 0.0894841775 * a - 1.2914855480 * b;
+      const l = l_ * l_ * l_, mm = m_ * m_ * m_, s = s_ * s_ * s_;
+      const lr = 4.0767416621 * l - 3.3077115913 * mm + 0.2309699292 * s;
+      const lg = -1.2684380046 * l + 2.6097574011 * mm - 0.3413193965 * s;
+      const lb = -0.0041960863 * l - 0.7034186147 * mm + 1.7076147010 * s;
+      const enc = (c) => { c = Math.max(0, Math.min(1, c)); return Math.round((c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055) * 255); };
+      rgb = [enc(lr), enc(lg), enc(lb)];
+    }
+    rgbCache[raw] = rgb;
+    return rgb;
+  }
+
+  function initWater(canvas) {
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const scope = canvas.closest('[data-water-scope]');
+    const toggle = scope ? scope.querySelector('[data-water-toggle]') : null;
+    const shade = readToken('--color-shade');
+    const deep = readToken('--color-shade-2');
+    const li = readToken('--color-light');
+    const spec = [readToken('--spec-1'), readToken('--spec-2'), readToken('--spec-3'), readToken('--spec-4')];
+    const state = { seen: false, held: false, visible: !document.hidden, w: 0, h: 0, img: null, raf: 0, last: 0, t0: performance.now() };
+
+    const resize = () => {
+      const r = canvas.getBoundingClientRect();
+      const w = Math.max(96, Math.min(440, Math.round(r.width / 2.8)));
+      const h = Math.max(72, Math.min(320, Math.round(r.height / 2.8)));
+      if (w === state.w && h === state.h) return false;
+      state.w = w; state.h = h; canvas.width = w; canvas.height = h; state.img = ctx.createImageData(w, h);
+      return true;
+    };
+
+    const paint = (ms) => {
+      if (!state.img) return;
+      const { w, h } = state;
+      const d = state.img.data;
+      const t = ms * 0.00052;
+      const aspect = w / h;
+      let i = 0;
+      for (let y = 0; y < h; y++) {
+        const py = (y / h) * 6.4;
+        for (let x = 0; x < w; x++, i += 4) {
+          const px = (x / w) * 6.4 * aspect;
+          const wx = px + 0.72 * Math.sin(py * 1.05 + t * 1.15) + 0.38 * Math.sin((px + py) * 0.86 - t * 0.74);
+          const wy = py + 0.72 * Math.cos(px * 0.95 - t * 0.95) + 0.38 * Math.cos((px - py) * 0.9 + t * 0.82);
+          const a = Math.sin(wx * 1.9 + wy * 1.3 + t * 0.6);
+          const b = Math.sin(wx * 1.4 - wy * 2.2 - t * 0.48);
+          const c = Math.sin((wx - wy) * 1.7 + 1.1 + t * 0.37);
+          const sum = a + b + c;
+          const f1 = Math.pow(1 - Math.min(1, Math.abs(sum) / 1.2), 7);
+          const f2 = Math.pow(1 - Math.min(1, Math.abs(b + c * 0.9) / 1.05), 12);
+          let k = Math.min(1, (f1 * 0.95 + f2 * 0.55) * (0.9 + 0.1 * Math.sin(wx * 0.6 - t * 0.3)));
+          const depth = 0.62 + 0.2 * Math.sin(wx * 0.45 + wy * 0.35 - t * 0.25);
+          const br = deep[0] + (shade[0] - deep[0]) * depth;
+          const bg = deep[1] + (shade[1] - deep[1]) * depth;
+          const bb = deep[2] + (shade[2] - deep[2]) * depth;
+          let r = br + (li[0] - br) * k;
+          let g = bg + (li[1] - bg) * k;
+          let bl = bb + (li[2] - bb) * k;
+          if (k > 0.5) {
+            const sp = spec[Math.floor(wx * 0.8 + wy * 0.5 + t * 1.3) & 3];
+            const mix = Math.pow((k - 0.5) / 0.5, 1.4) * 0.5;
+            r += (sp[0] - r) * mix; g += (sp[1] - g) * mix; bl += (sp[2] - bl) * mix;
+          }
+          d[i] = r; d[i + 1] = g; d[i + 2] = bl; d[i + 3] = 255;
+        }
+      }
+      ctx.putImageData(state.img, 0, 0);
+    };
+
+    const shouldRun = () => state.seen && state.visible && !state.held && !reduce();
+    const frame = (now) => {
+      state.raf = 0;
+      if (!shouldRun()) return;
+      if (now - state.last > 42) {
+        resize();
+        paint(now - state.t0);
+        state.last = now;
+      }
+      state.raf = requestAnimationFrame(frame);
+    };
+    const sync = () => {
+      if (toggle) {
+        toggle.setAttribute('aria-pressed', String(state.held));
+        const label = toggle.querySelector('span');
+        if (label) label.textContent = state.held ? 'Продолжить' : 'Пауза';
+      }
+      if (shouldRun() && !state.raf) state.raf = requestAnimationFrame(frame);
+    };
+
+    resize();
+    paint(0);
+    if (reduce()) return;
+    if (toggle) {
+      toggle.hidden = false;
+      toggle.addEventListener('click', () => { state.held = !state.held; sync(); });
+    }
+    new IntersectionObserver(([entry]) => { state.seen = entry.isIntersecting; sync(); }, { threshold: 0.04 }).observe(canvas);
+    document.addEventListener('visibilitychange', () => { state.visible = !document.hidden; sync(); });
+    let rt = 0;
+    addEventListener('resize', () => {
+      clearTimeout(rt);
+      rt = setTimeout(() => { if (resize()) paint(reduce() ? 0 : performance.now() - state.t0); }, 180);
+    });
+    if (reduceQuery.addEventListener) reduceQuery.addEventListener('change', () => {
+      if (reduce()) { state.held = true; if (toggle) toggle.hidden = true; sync(); paint(0); }
+      else { state.held = false; if (toggle) toggle.hidden = false; sync(); }
+    });
+    sync();
+  }
+  document.querySelectorAll('canvas[data-water]').forEach(initWater);
+})();
+</script>
+</body>
+</html>
